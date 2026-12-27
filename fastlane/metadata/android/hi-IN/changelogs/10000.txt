@@ -1,0 +1,1 @@
+Initial release with full Hindi localization, stream-deck cue console, sponsor teleprompter, and YouTube A/B workbench.

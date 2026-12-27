@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PodMark</string>
+
+    <!-- Navigation & Status -->
+    <string name="nav_cue_deck">キューデッキ</string>
+    <string name="nav_sponsor">スポンサー</string>
+    <string name="nav_thumb_ab">サムネイル A/B</string>
+    <string name="nav_studio">スタジオ</string>
+    <string name="status_rec">録音中</string>
+    <string name="status_paused">一時停止</string>
+    <string name="status_standby">スタンバイ</string>
+    <string name="tier_free">無料</string>
+    <string name="tier_pro">プロ</string>
+
+    <!-- Shortcuts, Tile, Notification, Widget -->
+    <string name="shortcut_cue_short">キューデッキ</string>
+    <string name="shortcut_cue_long">ライブキューデッキを開く</string>
+    <string name="shortcut_sponsor_short">スポンサータイマー</string>
+    <string name="shortcut_sponsor_long">スポンサー原稿タイマーを開く</string>
+    <string name="tile_drop_cue_label">PodMarkキューを追加</string>
+    <string name="tile_tap_to_cue">タップしてキューを追加</string>
+    <string name="tile_stamped_cue_label">クイックタイルチャプター</string>
+    <string name="tile_stamped_feedback">スタンプ完了 %1$s</string>
+    <string name="notification_channel_name">ライブキューコンソール</string>
+    <string name="notification_channel_desc">録音中のロック画面キューマーカーコントロール</string>
+    <string name="notification_recording_live">ライブ中 • %1$s</string>
+    <string name="notification_recording_paused">一時停止中 • %1$s</string>
+    <string name="notification_action_chapter">+ チャプター</string>
+    <string name="notification_action_retake">撮り直し</string>
+    <string name="widget_description">ライブエピソードのキュー数とスタジオクイック起動</string>
+    <string name="widget_cues_last">%1$d件のキュー • 最後 %2$s</string>
+
+    <!-- Live Cue Deck -->
+    <string name="cue_console_title">ライブ収録コンソール</string>
+    <string name="action_start_rec">録音開始</string>
+    <string name="action_pause">一時停止</string>
+    <string name="action_resume">再開</string>
+    <string name="action_reset_clock">リセット</string>
+    <string name="cue_label_hint">任意のキューラベル (例: 機材の解説)</string>
+    <string name="cue_matrix_title">ストリームデック式キューパッド</string>
+    <string name="cue_cat_chapter">チャプター</string>
+    <string name="cue_cat_retake">撮り直し</string>
+    <string name="cue_cat_broll">Bロール</string>
+    <string name="cue_cat_sponsor">スポンサー</string>
+    <string name="cue_cat_hook">クリップフック</string>
+    <string name="cue_cat_cut">カットマーク</string>
+    <string name="cue_default_chapter">新しいチャプター</string>
+    <string name="cue_default_retake">撮り直し要</string>
+    <string name="cue_default_broll">Bロール挿入</string>
+    <string name="cue_default_sponsor">スポンサー告知</string>
+    <string name="cue_default_hook">ショート動画フック</string>
+    <string name="cue_default_cut">トリムカット</string>
+    <string name="cue_timeline_title">エピソードキュータイムライン</string>
+    <string name="cue_count_badge">%1$d件のキュー</string>
+    <string name="cue_empty_title">キューがまだありません</string>
+    <string name="cue_empty_body">上記のパッドをタップして、ミリ秒単位の正確なタイムスタンプキューを追加します。</string>
+    <string name="cue_copy_youtube">YouTube 00:00をコピー</string>
+    <string name="cue_share_markdown">Markdownを共有</string>
+    <string name="cue_export_sheet_btn">プロ用エクスポート</string>
+    <string name="cue_ai_polish_btn">AIブラッシュアップ (Pro)</string>
+    <string name="cue_undo">削除を取り消す</string>
+    <string name="cue_edit_dialog_title">キューマーカーの編集</string>
+    <string name="cue_label_field">キュータイトル</string>
+    <string name="cue_note_field">制作ノート</string>
+    <string name="action_save">保存</string>
+    <string name="action_cancel">キャンセル</string>
+    <string name="action_delete">削除</string>
+    <string name="action_close">閉じる</string>
+
+    <!-- Pro Export Sheet -->
+    <string name="export_sheet_title">スタジオエクスポート形式</string>
+    <string name="export_yt_desc">YouTube用 00:00チャプターブロック形式</string>
+    <string name="export_pod2_title">Podcasting 2.0 JSON チャプター</string>
+    <string name="export_pod2_desc">RSS配信用の標準1.2.0チャプターJSON</string>
+    <string name="export_davinci_title">DaVinci Resolve EDL / CSV</string>
+    <string name="export_davinci_desc">フレーム時間コードマーカーのCSV</string>
+    <string name="export_pdf_title">スポンサー証明PDF</string>
+    <string name="export_pdf_desc">スポンサー向けの検証済み放送時間コンプライアンスシート</string>
+    <string name="msg_copied_youtube">YouTubeチャプターをクリップボードにコピーしました。</string>
+    <string name="msg_cue_stamped">%1$s を %2$s にスタンプしました</string>
+    <string name="msg_ai_polished">%1$d件のチャプタータイトルをブラッシュアップしました。</string>
+
+    <!-- Sponsor Teleprompter -->
+    <string name="sponsor_header">スポンサー原稿プロンプター</string>
+    <string name="sponsor_target_slot">目標スロット</string>
+    <string name="sponsor_target_wpm">ペース: %1$d WPM</string>
+    <string name="sponsor_word_stats">%1$d単語 • 予想 %2$d秒</string>
+    <string name="sponsor_countdown_label">残り時間</string>
+    <string name="sponsor_pace_ready">読出し準備完了</string>
+    <string name="sponsor_pace_on">適正ペース</string>
+    <string name="sponsor_pace_rushing">ハイペース</string>
+    <string name="sponsor_pace_behind">原稿を短縮</string>
+    <string name="sponsor_pace_over">超過</string>
+    <string name="sponsor_script_label">スポンサー原稿</string>
+    <string name="sponsor_name_label">スポンサーブランド</string>
+    <string name="sponsor_save_script">Vaultに保存 (Pro)</string>
+    <string name="sponsor_log_air">放送時間を記録</string>
+    <string name="sponsor_vault_title">保存されたスポンサー原稿</string>
+
+    <!-- Thumbnail A/B Workbench -->
+    <string name="thumb_header">サムネイル &amp; タイトル A/B ワークベンチ</string>
+    <string name="thumb_title_a_label">案 A タイトル</string>
+    <string name="thumb_title_b_label">案 B タイトル</string>
+    <string name="thumb_mobile_limit">モバイル %1$d / 50</string>
+    <string name="thumb_desktop_limit">デスクトップ %1$d / 70</string>
+    <string name="thumb_mobile_trunc_warn">モバイルフィードで省略されます</string>
+    <string name="thumb_mobile_fit_ok">モバイルフィードに収まります</string>
+    <string name="thumb_pick_a">フレームAを選択</string>
+    <string name="thumb_pick_b">フレームBを選択</string>
+    <string name="thumb_scrub_label">スクラブ時間バッジ: %1$s</string>
+    <string name="thumb_tv_overscan_toggle" formatted="false">テレビ5%オーバースキャン枠</string>
+    <string name="thumb_badge_risk">右下のバッジが %1$s 領域を隠します</string>
+    <string name="thumb_badge_safe">セーフゾーン調整済み</string>
+    <string name="thumb_ai_critique_btn">Gemini 2.5 Flash CTR分析 (Pro)</string>
+    <string name="thumb_ai_running">A/Bフックを分析中…</string>
+
+    <!-- Studio Hub, Sync, Billing & Settings -->
+    <string name="studio_header">スタジオアーカイブ &amp; 同期</string>
+    <string name="studio_new_episode_btn">新規エピソード</string>
+    <string name="studio_new_episode_title">エピソード作成</string>
+    <string name="studio_episode_name_hint">エピソードタイトル</string>
+    <string name="studio_analytics_title">エピソードペース分析</string>
+    <string name="studio_analytics_summary">%1$dエピソード • 合計%2$dキュー • %3$dスポンサー告知</string>
+    <string name="studio_pro_card_title">PodMark Pro</string>
+    <string name="studio_pro_active_desc">すべてのプロ用エクスポート、Gemini CTR分析 &amp; クラウド同期が有効です。</string>
+    <string name="studio_pro_free_desc">Gemini 2.5 Flash分析、JSON/EDL/PDFエクスポート &amp; マルチデバイス同期を解除。</string>
+    <string name="studio_upgrade_btn">Proにアップグレード</string>
+    <string name="studio_sync_title">Google マルチデバイス同期</string>
+    <string name="studio_sync_signin">Googleでログイン</string>
+    <string name="studio_sync_signout">ログアウト</string>
+    <string name="studio_sync_now">今すぐ同期</string>
+    <string name="studio_sync_offline_note" formatted="false">完全にオフラインで動作します。クラウド同期はProで任意利用可能です。</string>
+    <string name="studio_settings_title">コンソール設定</string>
+    <string name="studio_dynamic_color">Material You ダイナミックカラー</string>
+    <string name="studio_theme_label">外観</string>
+    <string name="theme_system">システム設定</string>
+    <string name="theme_light">ライト</string>
+    <string name="theme_dark">ダーク</string>
+    <string name="studio_pro_preview_toggle">Proプレビューのデバッグ / テスト</string>
+    <string name="studio_pro_preview_desc">PlayビリングなしでPro機能をローカルでプレビュー</string>
+    <string name="studio_notif_permission">ロック画面キュー通知を有効化</string>
+
+    <!-- Paywall Sheet -->
+    <string name="paywall_title">PodMark Pro の解除</string>
+    <string name="paywall_subtitle">週刊ポッドキャスト &amp; 高CTR YouTubeクリエイター向け。</string>
+    <string name="paywall_feat_ai">Gemini 2.5 Flash サムネイルCTR分析 &amp; チャプターブラッシュアップ</string>
+    <string name="paywall_feat_exports">Podcasting 2.0 JSON、DaVinci Resolve CSV &amp; スポンサーPDF</string>
+    <string name="paywall_feat_sync">マルチ番組Firestoreクラウドバックアップ &amp; スポンサーVault</string>
+    <string name="paywall_plan_yearly">年間Proプラン (最得)</string>
+    <string name="paywall_plan_monthly">月間Proプラン</string>
+    <string name="paywall_plan_lifetime">スタジオ永続ライセンス</string>
+    <string name="paywall_best_badge" formatted="false">50%OFF</string>
+    <string name="paywall_restore">購入を復元</string>
+</resources>

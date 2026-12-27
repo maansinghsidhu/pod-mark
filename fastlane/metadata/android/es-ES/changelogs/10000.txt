@@ -1,0 +1,4 @@
+• Consola de cues táctiles en vivo y atajos en pantalla de bloqueo.
+• Teleprompter con control de ritmo WPM para patrocinadores.
+• Banco de pruebas A/B para miniaturas y títulos de YouTube con verificación de zonas seguras.
+• Exportaciones Pro (JSON, EDL, CSV, PDF) y análisis con Gemini Flash.

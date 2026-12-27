@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="live_cue_deck"
+        android:enabled="true"
+        android:icon="@drawable/ic_tile_cue"
+        android:shortcutShortLabel="@string/shortcut_cue_short"
+        android:shortcutLongLabel="@string/shortcut_cue_long">
+        <intent
+            android:action="com.northfield.podmark.action.OPEN_CUE_DECK"
+            android:targetPackage="com.northfield.podmark"
+            android:targetClass="com.northfield.podmark.MainActivity" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="sponsor_timer"
+        android:enabled="true"
+        android:icon="@drawable/ic_tile_sponsor"
+        android:shortcutShortLabel="@string/shortcut_sponsor_short"
+        android:shortcutLongLabel="@string/shortcut_sponsor_long">
+        <intent
+            android:action="com.northfield.podmark.action.OPEN_SPONSOR"
+            android:targetPackage="com.northfield.podmark"
+            android:targetClass="com.northfield.podmark.MainActivity" />
+    </shortcut>
+</shortcuts>

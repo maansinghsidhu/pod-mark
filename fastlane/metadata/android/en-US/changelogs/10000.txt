@@ -1,0 +1,6 @@
+v1.0.0 — Initial PodMark release:
+• Tactile Stream-Deck live cue console & lock-screen notification / Quick Settings tile
+• One-tap YouTube 00:00 chapters & Markdown show notes export
+• 60fps Sponsor-Read teleprompter with WPM pace bar
+• Interactive Thumbnail A/B safe-zone & title truncation workbench
+• Optional Pro tier with Gemini 2.5 Flash CTR critique, Podcasting 2.0 JSON, DaVinci CSV, Sponsor PDF & Firestore sync

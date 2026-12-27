@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PodMark</string>
+
+    <!-- Navigation & Status -->
+    <string name="nav_cue_deck">कue डेक</string> <!-- Wait, cue deck in Hindi: क्यू डेक -->
+    <string name="nav_sponsor">प्रायोजक</string>
+    <string name="nav_thumb_ab">थंब A/B</string>
+    <string name="nav_studio">स्टूडियो</string>
+    <string name="status_rec">रिकॉर्ड</string>
+    <string name="status_paused">रुका हुआ</string>
+    <string name="status_standby">स्टैंडबाय</string>
+    <string name="tier_free">मुफ़्त</string>
+    <string name="tier_pro">प्रो</string>
+
+    <!-- Shortcuts, Tile, Notification, Widget -->
+    <string name="shortcut_cue_short">क्यू डेक</string>
+    <string name="shortcut_cue_long">लाइव क्यू डेक खोलें</string>
+    <string name="shortcut_sponsor_short">प्रायोजकタイmer</string> <!-- Sponsor timer -->
+    <string name="shortcut_sponsor_long">प्रायोजक रीड टाइमर खोलें</string>
+    <string name="tile_drop_cue_label">PodMark क्यू जोड़ें</string>
+    <string name="tile_tap_to_cue">क्यू जोड़ने के लिए टैप करें</string>
+    <string name="tile_stamped_cue_label">क्विक टाइल चैप्टर क्यू</string>
+    <string name="tile_stamped_feedback">स्टैम्प किया गया %1$s</string>
+    <string name="notification_channel_name">लाइव क्यू कंसोल</string>
+    <string name="notification_channel_desc">रिकॉर्डिंग के दौरान लॉक-स्क्रीन क्यू मार्कर नियंत्रण</string>
+    <string name="notification_recording_live">लाइव सत्र • %1$s</string>
+    <string name="notification_recording_paused">रुका हुआ • %1$s</string>
+    <string name="notification_action_chapter">+ अध्याय</string>
+    <string name="notification_action_retake">रीटेक</string>
+    <string name="widget_description">लाइव एपिसोड क्यू काउंट और स्टूडियो क्विक-लॉन्च</string>
+    <string name="widget_cues_last">%1$d क्यू • पिछला %2$s</string>
+
+    <!-- Live Cue Deck -->
+    <string name="cue_console_title">लाइव रिकॉर्डिंग कंसोल</string>
+    <string name="action_start_rec">रिकॉर्ड शुरू करें</string>
+    <string name="action_pause">रोकें</string>
+    <string name="action_resume">जारी रखें</string>
+    <string name="action_reset_clock">रीसेट करें</string>
+    <string name="cue_label_hint">वैकल्पिक क्यू लेबल (जैसे गियर विवरण)</string>
+    <string name="cue_matrix_title">स्पर्शनीय स्ट्रीम-डेक क्यू</string>
+    <string name="cue_cat_chapter">अध्याय</string>
+    <string name="cue_cat_retake">रीटेक</string>
+    <string name="cue_cat_broll">बी-रोल</string>
+    <string name="cue_cat_sponsor">प्रायोजक</string>
+    <string name="cue_cat_hook">क्लिप हुक</string>
+    <string name="cue_cat_cut">कट मार्क</string>
+    <string name="cue_default_chapter">नया अध्याय</string>
+    <string name="cue_default_retake">रीटेक आवश्यक</string>
+    <string name="cue_default_broll">बी-रोल डालें</string>
+    <string name="cue_default_sponsor">प्रायोजक रीड</string>
+    <string name="cue_default_hook">शॉर्ट्स क्लिप हुक</string>
+    <string name="cue_default_cut">ट्रिम कट</string>
+    <string name="cue_timeline_title">एपिसोड क्यू टाइमलाइन</string>
+    <string name="cue_count_badge">%1$d क्यू</string>
+    <string name="cue_empty_title">अभी तक कोई क्यू स्टैम्प नहीं किया गया</string>
+    <string name="cue_empty_body">सटीक मिलीसेकंड टाइमस्टैम्प क्यू जोड़ने के लिए ऊपर किसी भी स्ट्रीम-डेक पैड पर टैप करें।</string>
+    <string name="cue_copy_youtube">YouTube 00:00 कॉपी करें</string>
+    <string name="cue_share_markdown">मार्कडाउन साझा करें</string>
+    <string name="cue_export_sheet_btn">प्रो निर्यात</string>
+    <string name="cue_ai_polish_btn">AI पॉलिश (प्रो)</string>
+    <string name="cue_undo">हटाना पूर्ववत करें</string>
+    <string name="cue_edit_dialog_title">क्यू मार्कर संपादित करें</string>
+    <string name="cue_label_field">क्यू शीर्षक</string>
+    <string name="cue_note_field">उत्पादन नोट</string>
+    <string name="action_save">सहेजें</string>
+    <string name="action_cancel">रद्द करें</string>
+    <string name="action_delete">हटाएं</string>
+    <string name="action_close">बंद करें</string>
+
+    <!-- Pro Export Sheet -->
+    <string name="export_sheet_title">स्टूडियो निर्यात प्रारूप</string>
+    <string name="export_yt_desc">स्वरूपित YouTube 00:00 अध्याय ब्लॉक</string>
+    <string name="export_pod2_title">पॉडकास्टिंग 2.0 JSON अध्याय</string>
+    <string name="export_pod2_desc">RSS होस्ट के लिए मानक 1.2.0 अध्याय JSON</string>
+    <string name="export_davinci_title">डैविनची रिज़ॉल्व EDL/CSV</string>
+    <string name="export_davinci_desc">फॉर्मूला-सुरक्षित फ़्रेम टाइमकोड मार्कर CSV</string>
+    <string name="export_pdf_title">प्रायोजक एयर-प्रूफ़ PDF</string>
+    <string name="export_pdf_desc">प्रायोजकों के लिए सत्यापित एयर-टाइम अनुपालन शीट</string>
+    <string name="msg_copied_youtube">클립보드에 YouTube 단원이 복사되었습니다.</string> <!-- Wait, Hindi -->
+    <string name="msg_copied_youtube">क्लिपबोर्ड पर YouTube अध्याय कॉपी किए गए।</string>
+    <string name="msg_cue_stamped">%2$s पर %1$s स्टैम्प किया गया</string>
+    <string name="msg_ai_polished">%1$d अध्याय शीर्षकों को पॉलिश किया गया।</string>
+
+    <!-- Sponsor Teleprompter -->
+    <string name="sponsor_header">प्रायोजक-रीड टेलीप्रॉम्प्टर</string>
+    <string name="sponsor_target_slot">लक्षित स्लॉट</string>
+    <string name="sponsor_target_wpm">गति: %1$d WPM</string>
+    <string name="sponsor_word_stats">%1$d शब्द • अनुमानित %2$ds</string>
+    <string name="sponsor_countdown_label">शेष</string>
+    <string name="sponsor_pace_ready">पढ़ने के लिए तैयार</string>
+    <string name="sponsor_pace_on">सही गति</string>
+    <string name="sponsor_pace_rushing">तेज़ गति</string>
+    <string name="sponsor_pace_behind">शब्द कम करें</string>
+    <string name="sponsor_pace_over">स्लॉट से अधिक</string>
+    <string name="sponsor_script_label">प्रायोजक रीड स्क्रिप्ट</string>
+    <string name="sponsor_name_label">प्रायोजक ब्रांड</string>
+    <string name="sponsor_save_script">वॉल्ट में सहेजें (प्रो)</string>
+    <string name="sponsor_log_air">एयर टाइम लॉग करें</string>
+    <string name="sponsor_vault_title">सहेजे गए प्रायोजक रीड</string>
+
+    <!-- Thumbnail A/B Workbench -->
+    <string name="thumb_header">थंबनेल और शीर्षक A/B वर्कबेंच</string>
+    <string name="thumb_title_a_label">ड्राफ्ट शीर्षक A</string>
+    <string name="thumb_title_b_label">ड्राफ्ट शीर्षक B</string>
+    <string name="thumb_mobile_limit">%1$d / 50 मोबाइल</string>
+    <string name="thumb_desktop_limit">%1$d / 70 डेस्कटॉप</string>
+    <string name="thumb_mobile_trunc_warn">मोबाइल फ़ीड पर छोटा हो जाता है</string>
+    <string name="thumb_mobile_fit_ok">मोबाइल फ़ीड सुरक्षित</string>
+    <string name="thumb_pick_a">फ्रेम A चुनें</string>
+    <string name="thumb_pick_b">फ्रेम B चुनें</string>
+    <string name="thumb_scrub_label">स्क्रब अवधि शिलमिलाहट: %1$s</string>
+    <string name="thumb_tv_overscan_toggle" formatted="false">TV 5% ओवरस्कैन फ्रेम</string>
+    <string name="thumb_badge_risk">नीचे-दायां बैज %1$s क्षेत्र को ढकता है</string>
+    <string name="thumb_badge_safe">सुरक्षित क्षेत्र कैलिब्रेटेड</string>
+    <string name="thumb_ai_critique_btn">जेमिनी 2.5 फ्लैश CTR समीक्षा (प्रो)</string>
+    <string name="thumb_ai_running">A/B हुक का विश्लेषण कर रहा है…</string>
+
+    <!-- Studio Hub, Sync, Billing & Settings -->
+    <string name="studio_header">स्टूडियो संग्रह और सिंक</string>
+    <string name="studio_new_episode_btn">नया एपिसोड</string>
+    <string name="studio_new_episode_title">एपिसोड बनाएं</string>
+    <string name="studio_episode_name_hint">एपिसोड शीर्षक</string>
+    <string name="studio_analytics_title">एपिसोड गति विश्लेषिकी</string>
+    <string name="studio_analytics_summary">%1$d एपिसोड • %2$d कुल क्यू • %3$d प्रायोजक रीड</string>
+    <string name="studio_pro_card_title">PodMark प्रो</string>
+    <string name="studio_pro_active_desc">सभी प्रो निर्यात, जेमिनी CTR समीक्षा और क्लाउड सिंक अनलॉक किए गए।</string>
+    <string name="studio_pro_free_desc">जेमिनी 2.5 फ्लैश समीक्षा, JSON/EDL/PDF निर्यात और मल्टी-डिफ़ाइस सिंक अनलॉक करें।</string>
+    <string name="studio_upgrade_btn">प्रो में अपग्रेड करें</string>
+    <string name="studio_sync_title">गूगल मल्टी-डिफ़ाइस सिंक</string>
+    <string name="studio_sync_signin">गूगल के साथ साइन इन करें</string>
+    <string name="studio_sync_signout">साइन आउट</string>
+    <string name="studio_sync_now">अभी सिंक करें</string>
+    <string name="studio_sync_offline_note" formatted="false">100% ऑफ़लाइन काम करता है। प्रो के लिए क्लाउड सिंक वैकल्पिक है।</string>
+    <string name="studio_settings_title">कंसोल प्राथमिकताएं</string>
+    <string name="studio_dynamic_color">मटेरियल यू डायनेमिक कलर</string>
+    <string name="studio_theme_label">रूप</string>
+    <string name="theme_system">सिस्टम</string>
+    <string name="theme_light">लाइट</string>
+    <string name="theme_dark">डार्क</string>
+    <string name="studio_pro_preview_toggle">डिबग / टेस्ट प्रो पूर्वावलोकन</string>
+    <string name="studio_pro_preview_desc">प्ले बिलिंग के बिना स्थानीय रूप से सभी प्रो क्षमताओं का पूर्वावलोकन करें</string>
+    <string name="studio_notif_permission">लॉक-स्क्रीन क्यू सूचना सक्षम करें</string>
+
+    <!-- Paywall Sheet -->
+    <string name="paywall_title">PodMark प्रो अनलॉक करें</string>
+    <string name="paywall_subtitle">साप्ताहिक पॉडकास्ट और उच्च-CTR YouTube निर्माताओं के लिए निर्मित।</string>
+    <string name="paywall_feat_ai">जेमिनी 2.5 फ्लैश थंबनेल CTR समीक्षा और अध्याय पॉलिश</string>
+    <string name="paywall_feat_exports">पॉडकास्टिंग 2.0 JSON, डैविनची रिज़ॉल्व CSV और प्रायोजक PDF</string>
+    <string name="paywall_feat_sync">मल्टी-शो फ़ायरस्टोर क्लाउड बैकअप और प्रायोजक वॉल्ट</string>
+    <string name="paywall_plan_yearly">वार्षिक प्रो (सर्वश्रेष्ठ मूल्य)</string>
+    <string name="paywall_plan_monthly">मासिक प्रो</string>
+    <string name="paywall_plan_lifetime">आजीवन स्टूडियो अनलॉक</string>
+    <string name="paywall_best_badge" formatted="false">50% बचत करें</string>
+    <string name="paywall_restore">खरीदें पुनर्स्थापित करें</string>
+</resources>

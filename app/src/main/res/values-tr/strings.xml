@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PodMark</string>
+
+    <!-- Navigation & Status -->
+    <string name="nav_cue_deck">İşaretler</string>
+    <string name="nav_sponsor">Sponsor</string>
+    <string name="nav_thumb_ab">Kapak A/B</string>
+    <string name="nav_studio">Stüdyo</string>
+    <string name="status_rec">KAYIT</string>
+    <string name="status_paused">DURDU</string>
+    <string name="status_standby">HAZIR</string>
+    <string name="tier_free">ÜCRETSİZ</string>
+    <string name="tier_pro">PRO</string>
+
+    <!-- Shortcuts, Tile, Notification, Widget -->
+    <string name="shortcut_cue_short">İşaret Paneli</string>
+    <string name="shortcut_cue_long">Canlı İşaret Panelini Aç</string>
+    <string name="shortcut_sponsor_short">Sponsor Sayacı</string>
+    <string name="shortcut_sponsor_long">Sponsor Okuma Sayacını Aç</string>
+    <string name="tile_drop_cue_label">PodMark İşareti Ekle</string>
+    <string name="tile_tap_to_cue">İşaret eklemek için dokun</string>
+    <string name="tile_stamped_cue_label">Hızlı Ayar Bölüm İşareti</string>
+    <string name="tile_stamped_feedback">İşaretlendi: %1$s</string>
+    <string name="notification_channel_name">Canlı İşaret Konsolu</string>
+    <string name="notification_channel_desc">Kayıt sırasında kilit ekranından işaret kontrolü</string>
+    <string name="notification_recording_live">Canlı Oturum • %1$s</string>
+    <string name="notification_recording_paused">Duraklatıldı • %1$s</string>
+    <string name="notification_action_chapter">+ Bölüm</string>
+    <string name="notification_action_retake">Tekrar</string>
+    <string name="widget_description">Canlı bölüm işaret sayısı ve stüdyo hızlı başlatma</string>
+    <string name="widget_cues_last">%1$d işaret • Son %2$s</string>
+
+    <!-- Live Cue Deck -->
+    <string name="cue_console_title">Canlı Kayıt Konsolu</string>
+    <string name="action_start_rec">Kayda Başla</string>
+    <string name="action_pause">Duraklat</string>
+    <string name="action_resume">Devam Et</string>
+    <string name="action_reset_clock">Sıfırla</string>
+    <string name="cue_label_hint">İsteğe bağlı işaret etiketi (örn. Ekipman İncelemesi)</string>
+    <string name="cue_matrix_title">Dokunsal Stream-Deck İşaretleri</string>
+    <string name="cue_cat_chapter">Bölüm</string>
+    <string name="cue_cat_retake">Tekrar</string>
+    <string name="cue_cat_broll">B-Roll</string>
+    <string name="cue_cat_sponsor">Sponsor</string>
+    <string name="cue_cat_hook">Klip Kancası</string>
+    <string name="cue_cat_cut">Kesim</string>
+    <string name="cue_default_chapter">Yeni Bölüm</string>
+    <string name="cue_default_retake">Tekrar Çekim</string>
+    <string name="cue_default_broll">B-Roll Ekle</string>
+    <string name="cue_default_sponsor">Sponsor Okuması</string>
+    <string name="cue_default_hook">Shorts Klip Kancası</string>
+    <string name="cue_default_cut">Kesim Noktası</string>
+    <string name="cue_timeline_title">Bölüm İşaret Zaman Çizelgesi</string>
+    <string name="cue_count_badge">%1$d işaret</string>
+    <string name="cue_empty_title">Henüz işaret eklenmedi</string>
+    <string name="cue_empty_body">Milisaniye hassasiyetinde zaman damgası eklemek için yukarıdaki bir Stream-Deck tuşuna dokunun.</string>
+    <string name="cue_copy_youtube">YouTube 00:00 Kopyala</string>
+    <string name="cue_share_markdown">Markdown Paylaş</string>
+    <string name="cue_export_sheet_btn">Pro Dışa Aktarım</string>
+    <string name="cue_ai_polish_btn">YZ İyileştirme (Pro)</string>
+    <string name="cue_undo">Silmeyi Geri Al</string>
+    <string name="cue_edit_dialog_title">İşareti Düzenle</string>
+    <string name="cue_label_field">İşaret Başlığı</string>
+    <string name="cue_note_field">Prodüksiyon Notu</string>
+    <string name="action_save">Kaydet</string>
+    <string name="action_cancel">İptal</string>
+    <string name="action_delete">Sil</string>
+    <string name="action_close">Kapat</string>
+
+    <!-- Pro Export Sheet -->
+    <string name="export_sheet_title">Stüdyo Dışa Aktarım Formatları</string>
+    <string name="export_yt_desc">Biçimlendirilmiş YouTube 00:00 bölüm bloğu</string>
+    <string name="export_pod2_title">Podcasting 2.0 JSON Bölümleri</string>
+    <string name="export_pod2_desc">RSS sunucuları için standart 1.2.0 JSON bölümleri</string>
+    <string name="export_davinci_title">DaVinci Resolve EDL/CSV</string>
+    <string name="export_davinci_desc">Formül korumalı kare zaman kodu işaretçisi CSV</string>
+    <string name="export_pdf_title">Sponsor Yayın Kanıtı PDF</string>
+    <string name="export_pdf_desc">Sponsorlar için doğrulanmış yayın süresi raporu</string>
+    <string name="msg_copied_youtube">YouTube bölümleri panoya kopyalandı.</string>
+    <string name="msg_cue_stamped">%2$s anında %1$s işaretlendi</string>
+    <string name="msg_ai_polished">%1$d bölüm başlığı iyileştirildi.</string>
+
+    <!-- Sponsor Teleprompter -->
+    <string name="sponsor_header">Sponsor Okuma Prompteri</string>
+    <string name="sponsor_target_slot">Hedef Süre</string>
+    <string name="sponsor_target_wpm">Hız: %1$d WPM</string>
+    <string name="sponsor_word_stats">%1$d kelime • Tahm. %2$dsn</string>
+    <string name="sponsor_countdown_label">Kalan</string>
+    <string name="sponsor_pace_ready">Okumaya Hazır</string>
+    <string name="sponsor_pace_on">Hızında</string>
+    <string name="sponsor_pace_rushing">Çok Hızlı</string>
+    <string name="sponsor_pace_behind">Kelime Kısalt</string>
+    <string name="sponsor_pace_over">Süre Aşıldı</string>
+    <string name="sponsor_script_label">Sponsor Okuma Metni</string>
+    <string name="sponsor_name_label">Sponsor Markası</string>
+    <string name="sponsor_save_script">Kasaya Kaydet (Pro)</string>
+    <string name="sponsor_log_air">Yayın Süresini Kaydet</string>
+    <string name="sponsor_vault_title">Kayıtlı Sponsor Metinleri</string>
+
+    <!-- Thumbnail A/B Workbench -->
+    <string name="thumb_header">Kapak Resmi &amp; Başlık A/B Atölyesi</string>
+    <string name="thumb_title_a_label">Başlık Taslağı A</string>
+    <string name="thumb_title_b_label">Başlık Taslağı B</string>
+    <string name="thumb_mobile_limit">%1$d / 50 mobil</string>
+    <string name="thumb_desktop_limit">%1$d / 70 masaüstü</string>
+    <string name="thumb_mobile_trunc_warn">Mobil akışta kesiliyor</string>
+    <string name="thumb_mobile_fit_ok">Mobil akış için uygun</string>
+    <string name="thumb_pick_a">Kare A Seç</string>
+    <string name="thumb_pick_b">Kare B Seç</string>
+    <string name="thumb_scrub_label">Süre Rozeti Kontrolü: %1$s</string>
+    <string name="thumb_tv_overscan_toggle" formatted="false">TV %5 Taşma Çerçevesi</string>
+    <string name="thumb_badge_risk">Sağ alt rozet %1$s bölgesini kapatıyor</string>
+    <string name="thumb_badge_safe">Güvenli alan kalibre edildi</string>
+    <string name="thumb_ai_critique_btn">Gemini 2.5 Flash TO Analizi (Pro)</string>
+    <string name="thumb_ai_running">A/B kancaları analiz ediliyor…</string>
+
+    <!-- Studio Hub, Sync, Billing & Settings -->
+    <string name="studio_header">Stüdyo Arşivi &amp; Eşitleme</string>
+    <string name="studio_new_episode_btn">Yeni Bölüm</string>
+    <string name="studio_new_episode_title">Bölüm Oluştur</string>
+    <string name="studio_episode_name_hint">Bölüm Başlığı</string>
+    <string name="studio_analytics_title">Bölüm Tempo Analizi</string>
+    <string name="studio_analytics_summary">%1$d bölüm • %2$d toplam işaret • %3$d sponsor okuması</string>
+    <string name="studio_pro_card_title">PodMark Pro</string>
+    <string name="studio_pro_active_desc">Tüm Pro dışa aktarımlar, Gemini TO analizi &amp; bulut eşitleme açık.</string>
+    <string name="studio_pro_free_desc">Gemini 2.5 Flash analizi, JSON/EDL/PDF dışa aktarımlar &amp; çoklu cihaz eşitlemeyi açın.</string>
+    <string name="studio_upgrade_btn">Pro\'ya Yükselt</string>
+    <string name="studio_sync_title">Google Çoklu Cihaz Eşitleme</string>
+    <string name="studio_sync_signin">Google ile Giriş Yap</string>
+    <string name="studio_sync_signout">Çıkış Yap</string>
+    <string name="studio_sync_now">Şimdi Eşitle</string>
+    <string name="studio_sync_offline_note" formatted="false">%100 çevrimdışı çalışır. Bulut eşitleme Pro için isteğe bağlıdır.</string>
+    <string name="studio_settings_title">Konsol Tercihleri</string>
+    <string name="studio_dynamic_color">Material You Dinamik Renkler</string>
+    <string name="studio_theme_label">Görünüm</string>
+    <string name="theme_system">Sistem</string>
+    <string name="theme_light">Açık</string>
+    <string name="theme_dark">Koyu</string>
+    <string name="studio_pro_preview_toggle">Hata Ayıklama / Pro Önizleme</string>
+    <string name="studio_pro_preview_desc">Tüm Pro özelliklerini Play Faturalandırma olmadan yerel önizleyin</string>
+    <string name="studio_notif_permission">Kilit Ekranı İşaret Bildirimini Etkinleştir</string>
+
+    <!-- Paywall Sheet -->
+    <string name="paywall_title">PodMark Pro\'yu Aç</string>
+    <string name="paywall_subtitle">Haftalık podcastler &amp; yüksek TO hedefli YouTube üreticileri için.</string>
+    <string name="paywall_feat_ai">Gemini 2.5 Flash Kapak TO Analizi &amp; Bölüm Başlığı İyileştirme</string>
+    <string name="paywall_feat_exports">Podcasting 2.0 JSON, DaVinci Resolve CSV &amp; Sponsor PDF</string>
+    <string name="paywall_feat_sync">Çoklu yayın Firestore bulut yedekleme &amp; sponsor kasası</string>
+    <string name="paywall_plan_yearly">Yıllık Pro (En Avantajlı)</string>
+    <string name="paywall_plan_monthly">Aylık Pro</string>
+    <string name="paywall_plan_lifetime">Ömür Boyu Stüdyo Kilidi</string>
+    <string name="paywall_best_badge" formatted="false">%50 TASARRUF</string>
+    <string name="paywall_restore">Satın Alımları Geri Yükle</string>
+</resources>

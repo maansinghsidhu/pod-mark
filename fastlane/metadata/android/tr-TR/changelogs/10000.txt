@@ -1,0 +1,6 @@
+v1.0.0 — İlk PodMark sürümü:
+• Dokunsal Stream-Deck canlı işaret konsolu, kilit ekranı bildirimi ve Hızlı Ayarlar kutucuğu
+• Tek dokunuşla YouTube 00:00 bölümleri ve Markdown bölüm notları dışa aktarımı
+• WPM hız çubuklu 60 fps Sponsor Okuma prompteri
+• Etkileşimli Kapak A/B güvenli alan ve başlık kesilme atölyesi
+• Gemini 2.5 Flash TO analizi, Podcasting 2.0 JSON, DaVinci CSV, Sponsor PDF ve Firestore eşitlemeli isteğe bağlı Pro sürüm

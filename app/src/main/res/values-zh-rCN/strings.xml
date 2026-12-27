@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PodMark</string>
+
+    <!-- Navigation & Status -->
+    <string name="nav_cue_deck">Cue 控台</string>
+    <string name="nav_sponsor">赞助商</string>
+    <string name="nav_thumb_ab">封面 A/B</string>
+    <string name="nav_studio">演播室</string>
+    <string name="status_rec">录制中</string>
+    <string name="status_paused">已暂停</string>
+    <string name="status_standby">就绪</string>
+    <string name="tier_free">免费版</string>
+    <string name="tier_pro">专业版</string>
+
+    <!-- Shortcuts, Tile, Notification, Widget -->
+    <string name="shortcut_cue_short">Cue 控台</string>
+    <string name="shortcut_cue_long">打开实时 Cue 控台</string>
+    <string name="shortcut_sponsor_short">赞助商计时器</string>
+    <string name="shortcut_sponsor_long">打开赞助商播读计时器</string>
+    <string name="tile_drop_cue_label">添加 PodMark Cue</string>
+    <string name="tile_tap_to_cue">点击放置 Cue 标记</string>
+    <string name="tile_stamped_cue_label">快捷磁贴章节 Cue</string>
+    <string name="tile_stamped_feedback">已标记 %1$s</string>
+    <string name="notification_channel_name">实时 Cue 控制台</string>
+    <string name="notification_channel_desc">录制时锁屏 Cue 标记控制</string>
+    <string name="notification_recording_live">直播/录制中 • %1$s</string>
+    <string name="notification_recording_paused">已暂停 • %1$s</string>
+    <string name="notification_action_chapter">+ 章节</string>
+    <string name="notification_action_retake">重录</string>
+    <string name="widget_description">实时单集 Cue 数量与演播室快捷启动</string>
+    <string name="widget_cues_last">%1$d 个 Cue • 最近 %2$s</string>
+
+    <!-- Live Cue Deck -->
+    <string name="cue_console_title">实时录制控制台</string>
+    <string name="action_start_rec">开始录制</string>
+    <string name="action_pause">暂停</string>
+    <string name="action_resume">恢复</string>
+    <string name="action_reset_clock">重置</string>
+    <string name="cue_label_hint">可选 Cue 标签（例如：设备拆解）</string>
+    <string name="cue_matrix_title">触觉 Stream-Deck 风格 Cue 盘</string>
+    <string name="cue_cat_chapter">章节</string>
+    <string name="cue_cat_retake">重录</string>
+    <string name="cue_cat_broll">B-Roll 垫片</string>
+    <string name="cue_cat_sponsor">赞助商</string>
+    <string name="cue_cat_hook">精彩吸睛点</string>
+    <string name="cue_cat_cut">剪切点</string>
+    <string name="cue_default_chapter">新章节</string>
+    <string name="cue_default_retake">需要重录</string>
+    <string name="cue_default_broll">插入 B-Roll</string>
+    <string name="cue_default_sponsor">赞助商口播</string>
+    <string name="cue_default_hook">短视频高潮吸睛点</string>
+    <string name="cue_default_cut">修剪切点</string>
+    <string name="cue_timeline_title">单集 Cue 时间线</string>
+    <string name="cue_count_badge">%1$d 个 Cue</string>
+    <string name="cue_empty_title">暂未添加任何 Cue 标记</string>
+    <string name="cue_empty_body">点击上方任意 Stream-Deck 盘即可精准打上毫秒级时间戳 Cue。</string>
+    <string name="cue_copy_youtube">复制 YouTube 00:00 格式</string>
+    <string name="cue_share_markdown">分享 Markdown</string>
+    <string name="cue_export_sheet_btn">专业版导出</string>
+    <string name="cue_ai_polish_btn">AI 润色 (Pro)</string>
+    <string name="cue_undo">撤销删除</string>
+    <string name="cue_edit_dialog_title">编辑 Cue 标记</string>
+    <string name="cue_label_field">Cue 标题</string>
+    <string name="cue_note_field">制作备注</string>
+    <string name="action_save">保存</string>
+    <string name="action_cancel">取消</string>
+    <string name="action_delete">删除</string>
+    <string name="action_close">关闭</string>
+
+    <!-- Pro Export Sheet -->
+    <string name="export_sheet_title">演播室导出格式</string>
+    <string name="export_yt_desc">格式化的 YouTube 00:00 章节区块</string>
+    <string name="export_pod2_title">Podcasting 2.0 JSON 章节</string>
+    <string name="export_pod2_desc">适用于 RSS 托管平台的标准 1.2.0 章节 JSON</string>
+    <string name="export_davinci_title">达芬奇 (DaVinci Resolve) EDL / CSV</string>
+    <string name="export_davinci_desc">公式安全的帧时码标记 CSV</string>
+    <string name="export_pdf_title">赞助商播出证明 PDF</string>
+    <string name="export_pdf_desc">为赞助商提供的已验证播出时长合规报表</string>
+    <string name="msg_copied_youtube">已将 YouTube 章节复制到剪贴板。</string>
+    <string name="msg_cue_stamped">已在 %2$s 处标记 %1$s</string>
+    <string name="msg_ai_polished">已成功润色 %1$d 个章节标题。</string>
+
+    <!-- Sponsor Teleprompter -->
+    <string name="sponsor_header">赞助商口播提词器</string>
+    <string name="sponsor_target_slot">目标时长档位</string>
+    <string name="sponsor_target_wpm">语速: %1$d WPM</string>
+    <string name="sponsor_word_stats">%1$d 字 • 预计 %2$d 秒</string>
+    <string name="sponsor_countdown_label">剩余时间</string>
+    <string name="sponsor_pace_ready">随时准备播读</string>
+    <string name="sponsor_pace_on">语速正合适</string>
+    <string name="sponsor_pace_rushing">语速偏快</string>
+    <string name="sponsor_pace_behind">建议精简字数</string>
+    <string name="sponsor_pace_over">超出时长档位</string>
+    <string name="sponsor_script_label">赞助商口播文案</string>
+    <string name="sponsor_name_label">赞助商品牌</string>
+    <string name="sponsor_save_script">保存至文案库 (Pro)</string>
+    <string name="sponsor_log_air">记录广播时长</string>
+    <string name="sponsor_vault_title">已保存的赞助商口播</string>
+
+    <!-- Thumbnail A/B Workbench -->
+    <string name="thumb_header">封面与标题 A/B 测试工作台</string>
+    <string name="thumb_title_a_label">草稿标题 A</string>
+    <string name="thumb_title_b_label">草稿标题 B</string>
+    <string name="thumb_mobile_limit">移动端 %1$d / 50 字符</string>
+    <string name="thumb_desktop_limit">桌面端 %1$d / 70 字符</string>
+    <string name="thumb_mobile_trunc_warn">在移动端信息流中将被截断</string>
+    <string name="thumb_mobile_fit_ok">移动端显示完整安全</string>
+    <string name="thumb_pick_a">选择画面 A</string>
+    <string name="thumb_pick_b">选择画面 B</string>
+    <string name="thumb_scrub_label">进度条时长角标: %1$s</string>
+    <string name="thumb_tv_overscan_toggle" formatted="false">电视 5% 过扫描安全框</string>
+    <string name="thumb_badge_risk">右下角角标将遮挡 %1$s 关键区域</string>
+    <string name="thumb_badge_safe">安全视效区域校准完毕</string>
+    <string name="thumb_ai_critique_btn">Gemini 2.5 Flash 点击率 (CTR) 评估 (Pro)</string>
+    <string name="thumb_ai_running">正在分析 A/B 吸引力…</string>
+
+    <!-- Studio Hub, Sync, Billing & Settings -->
+    <string name="studio_header">演播室归档与同步</string>
+    <string name="studio_new_episode_btn">新建单集</string>
+    <string name="studio_new_episode_title">创建单集</string>
+    <string name="studio_episode_name_hint">单集标题</string>
+    <string name="studio_analytics_title">单集节奏与密度分析</string>
+    <string name="studio_analytics_summary">%1$d 个单集 • 共 %2$d 个 Cue • %3$d 次赞助口播</string>
+    <string name="studio_pro_card_title">PodMark 专业版</string>
+    <string name="studio_pro_active_desc">所有专业导出、Gemini CTR 评估与云端同步已全部解锁。</string>
+    <string name="studio_pro_free_desc">解锁 Gemini 2.5 Flash 评估、JSON/EDL/PDF 导出及多设备同步。</string>
+    <string name="studio_upgrade_btn">升级至专业版</string>
+    <string name="studio_sync_title">Google 多设备云同步</string>
+    <string name="studio_sync_signin">使用 Google 账号登录</string>
+    <string name="studio_sync_signout">退出登录</string>
+    <string name="studio_sync_now">立即同步</string>
+    <string name="studio_sync_offline_note" formatted="false">支持 100% 离线运行。云同步为专业版可选功能。</string>
+    <string name="studio_settings_title">控制台偏好设置</string>
+    <string name="studio_dynamic_color">Material You 动态取色</string>
+    <string name="studio_theme_label">外观主题</string>
+    <string name="theme_system">跟随系统</string>
+    <string name="theme_light">浅色</string>
+    <string name="theme_dark">深色</string>
+    <string name="studio_pro_preview_toggle">调试 / 测试专业版预览</string>
+    <string name="studio_pro_preview_desc">无需通过 Google Play 结算即可在本地预览所有专业功能</string>
+    <string name="studio_notif_permission">启用锁屏 Cue 快捷通知</string>
+
+    <!-- Paywall Sheet -->
+    <string name="paywall_title">解锁 PodMark 专业版</string>
+    <string name="paywall_subtitle">专为周更播客与高点击率 YouTube 创作者打造。</string>
+    <string name="paywall_feat_ai">Gemini 2.5 Flash 封面 CTR 评估与章节智能润色</string>
+    <string name="paywall_feat_exports">Podcasting 2.0 JSON、达芬奇 CSV 及赞助商证明 PDF</string>
+    <string name="paywall_feat_sync">多节目 Firestore 云端备份与赞助商文案库</string>
+    <string name="paywall_plan_yearly">年度专业版（超值省心）</string>
+    <string name="paywall_plan_monthly">月度专业版</string>
+    <string name="paywall_plan_lifetime">演播室终身买断</string>
+    <string name="paywall_best_badge" formatted="false">省 50%</string>
+    <string name="paywall_restore">恢复购买</string>
+</resources>

@@ -1,0 +1,6 @@
+v1.0.0 — Erste PodMark-Version:
+• Taktile Stream-Deck-Live-Konsole, Sperrbildschirm-Steuerung & Schnelleinstellungen-Kachel
+• Ein-Tipp-Export für YouTube-00:00-Kapitel & Markdown-Shownotes
+• 60-fps-Sponsor-Teleprompter mit WPM-Tempoanzeige
+• Interaktives Thumbnail-A/B- & Safe-Zone-Studio mit Titel-Längenprüfung
+• Optionale Pro-Stufe mit Gemini 2.5 Flash CTR-Analyse, Podcasting 2.0 JSON, DaVinci CSV, Sponsor-PDF & Firestore-Sync

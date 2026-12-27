@@ -1,0 +1,22 @@
+PodMark, hantal web transkript araçlarıyla uğraşmadan tam zaman damgaları almak isteyen podcast yayıncıları ve YouTube içerik üreticileri için geliştirilmiş bir stüdyo işaret konsoludur.
+
+DOKUNSAL STREAM-DECK İŞARET KONSOLU (%100 ÇEVRİMDIŞI ÜCRETSİZ SÜRÜM)
+• Tek dokunuşla milisaniye hassasiyetinde Bölüm, Tekrar, B-Roll, Sponsor, Klip Kancası ve Kesim işaretleri bırakın.
+• Kayıt sırasında telefonunuzun kilidini açmadan doğrudan kilit ekranından veya Android Hızlı Ayarlar kutucuğundan işaret ekleyin.
+• Temiz YouTube 00:00 bölüm bloklarını (gerektiğinde otomatik 00:00 Giriş ekleyerek) biçimlendirin ve Markdown bölüm notlarını tek dokunuşla paylaşın.
+
+SPONSOR OKUMA PROMPTERI VE WPM GERİ SAYIMI
+• 30 sn, 45 sn, 60 sn veya 90 sn reklam sürelerini seçin, hedef konuşma hızınızı ayarlayın (110–190 WPM) ve okurken canlı hız çubuklarını takip edin.
+• Her sponsor için doğrulanmış yayın süresi uyum kayıtlarını tutun.
+
+YOUTUBE KAPAK RESMİ VE BAŞLIK A/B ATÖLYESİ
+• Taslak A ve B başlıklarını 50 karakterlik mobil akış ve 70 karakterlik masaüstü kesilme sınırlarına göre karşılaştırın.
+• YouTube'un sağ alt süre rozetinin veya %5 TV taşma alanının önemli metinleri kapatıp kapatmadığını görmek için etkileşimli güvenli alan tuvalini sürükleyerek kontrol edin.
+
+PODMARK PRO
+• Gemini 2.5 Flash Kapak A/B Tıklama Oranı (TO) Analizi ve SEO Bölüm Başlığı İyileştirme.
+• Podcasting 2.0 JSON Bölümleri, DaVinci Resolve EDL/CSV işaretçileri ve Sponsor Yayın Kanıtı PDF dışa aktarımları.
+• İsteğe bağlı Google Girişi ve kiracı bazlı yalıtılmış Firestore ile çoklu yayın bulut yedekleme ve eşitleme.
+
+GİZLİLİK SÖZÜ
+• Reklam yok, izleme SDK'sı yok, zorunlu giriş duvarı yok. Tamamen çevrimdışı çalışır.
