@@ -21,6 +21,7 @@ spotless {
                 "ktlint_standard_class-signature" to "disabled",
                 "ktlint_standard_function-signature" to "disabled",
                 "ktlint_standard_multiline-expression-wrapping" to "disabled",
+                "ktlint_standard_function-expression-body" to "disabled",
                 "max_line_length" to "120",
             ),
         )
