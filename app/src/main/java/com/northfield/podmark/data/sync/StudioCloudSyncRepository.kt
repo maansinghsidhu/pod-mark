@@ -11,7 +11,6 @@ import com.google.firebase.auth.FirebaseAuth
 import com.google.firebase.auth.GoogleAuthProvider
 import com.google.firebase.firestore.FirebaseFirestore
 import com.northfield.podmark.BuildConfig
-import com.northfield.podmark.R
 import com.northfield.podmark.domain.CueMarker
 import com.northfield.podmark.domain.Episode
 import com.northfield.podmark.domain.PodcastShow
