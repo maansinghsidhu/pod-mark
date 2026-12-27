@@ -2,17 +2,20 @@ package com.northfield.podmark
 
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.assertTextContains
+import androidx.compose.ui.test.hasTestTag
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.performClick
-import androidx.compose.ui.test.performScrollTo
+import androidx.compose.ui.test.performScrollToNode
 import androidx.compose.ui.test.performTextInput
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
+import org.robolectric.annotation.Config
 
 @RunWith(RobolectricTestRunner::class)
+@Config(qualifiers = "w412dp-h915dp-xxhdpi")
 class PodMarkUiTest {
 
     @get:Rule
@@ -26,10 +29,14 @@ class PodMarkUiTest {
                 true
             }.getOrDefault(false)
         }
+        composeRule.onNodeWithTag("screen_cue_deck").performScrollToNode(hasTestTag("badge_cue_count"))
         composeRule.onNodeWithTag("badge_cue_count").assertTextContains("3 cues")
+        composeRule.onNodeWithTag("screen_cue_deck").performScrollToNode(hasTestTag("input_cue_label"))
         composeRule.onNodeWithTag("input_cue_label").performTextInput("Deep Dive Hook")
+        composeRule.onNodeWithTag("screen_cue_deck").performScrollToNode(hasTestTag("pad_cue_chapter"))
         composeRule.onNodeWithTag("pad_cue_chapter").performClick()
 
+        composeRule.onNodeWithTag("screen_cue_deck").performScrollToNode(hasTestTag("badge_cue_count"))
         composeRule.waitUntil(5000L) {
             runCatching {
                 composeRule.onNodeWithTag("badge_cue_count").assertTextContains("4 cues")
@@ -50,7 +57,8 @@ class PodMarkUiTest {
 
         composeRule.onNodeWithTag("nav_studio").performClick()
         composeRule.onNodeWithTag("screen_studio").assertIsDisplayed()
-        composeRule.onNodeWithTag("switch_pro_preview").performScrollTo().performClick()
+        composeRule.onNodeWithTag("screen_studio").performScrollToNode(hasTestTag("switch_pro_preview"))
+        composeRule.onNodeWithTag("switch_pro_preview").performClick()
 
         composeRule.waitUntil(5000L) {
             runCatching {
