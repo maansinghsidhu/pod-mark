@@ -18,6 +18,9 @@ spotless {
                 "ktlint_function_naming_ignore_when_annotated_with" to "Composable",
                 "ktlint_standard_no-wildcard-imports" to "disabled",
                 "ktlint_standard_package-name" to "disabled",
+                "ktlint_standard_class-signature" to "disabled",
+                "ktlint_standard_function-signature" to "disabled",
+                "ktlint_standard_multiline-expression-wrapping" to "disabled",
                 "max_line_length" to "120",
             ),
         )
