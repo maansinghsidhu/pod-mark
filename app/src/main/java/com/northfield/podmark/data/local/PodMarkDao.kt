@@ -53,9 +53,6 @@ interface PodMarkDao {
     @Query("SELECT * FROM sponsor_scripts ORDER BY isCompleted ASC, id ASC")
     fun observeSponsorScripts(): Flow<List<SponsorScriptEntity>>
 
-    @Query("SELECT * FROM sponsor_scripts")
-    suspend fun getAllSponsorScripts(): List<SponsorScriptEntity>
-
     @Upsert
     suspend fun upsertSponsorScript(script: SponsorScriptEntity)
 
@@ -64,9 +61,6 @@ interface PodMarkDao {
 
     @Query("SELECT * FROM thumbnail_experiments ORDER BY id ASC")
     fun observeThumbnailExperiments(): Flow<List<ThumbnailExperimentEntity>>
-
-    @Query("SELECT * FROM thumbnail_experiments")
-    suspend fun getAllThumbnailExperiments(): List<ThumbnailExperimentEntity>
 
     @Upsert
     suspend fun upsertThumbnailExperiment(experiment: ThumbnailExperimentEntity)

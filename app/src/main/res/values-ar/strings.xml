@@ -82,7 +82,6 @@
     <string name="msg_ai_polished">تم تحسين عناوين %1$d فصل.</string>
 
     <!-- Sponsor Teleprompter -->
-    <string name="sponsor_header">تليبروم프تر إعلانات المستشهرين</string> <!-- Wait, تليبروم프تر -> تليبروم프تر or تلقين -->
     <string name="sponsor_header">جهاز التلقين لقراءات المستشهرين</string>
     <string name="sponsor_target_slot">الفتحة المستهدفة</string>
     <string name="sponsor_target_wpm">السرعة: %1$d كلمة/دقيقة</string>

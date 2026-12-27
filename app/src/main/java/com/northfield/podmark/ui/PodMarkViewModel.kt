@@ -80,6 +80,8 @@ data class PodMarkUiState(
     val snackbarMessage: String? = null,
 )
 
+// Root multi-tab ViewModel coordinates 4 studio tabs, billing, and cloud sync actions.
+@Suppress("TooManyFunctions")
 class PodMarkViewModel @JvmOverloads constructor(
     application: Application,
     private val repository: PodMarkRepository = PodMarkRepository(

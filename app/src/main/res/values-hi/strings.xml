@@ -3,7 +3,7 @@
     <string name="app_name">PodMark</string>
 
     <!-- Navigation & Status -->
-    <string name="nav_cue_deck">कue डेक</string> <!-- Wait, cue deck in Hindi: क्यू डेक -->
+    <string name="nav_cue_deck">क्यू डेक</string>
     <string name="nav_sponsor">प्रायोजक</string>
     <string name="nav_thumb_ab">थंब A/B</string>
     <string name="nav_studio">स्टूडियो</string>
@@ -77,7 +77,6 @@
     <string name="export_davinci_desc">फॉर्मूला-सुरक्षित फ़्रेम टाइमकोड मार्कर CSV</string>
     <string name="export_pdf_title">प्रायोजक एयर-प्रूफ़ PDF</string>
     <string name="export_pdf_desc">प्रायोजकों के लिए सत्यापित एयर-टाइम अनुपालन शीट</string>
-    <string name="msg_copied_youtube">클립보드에 YouTube 단원이 복사되었습니다.</string> <!-- Wait, Hindi -->
     <string name="msg_copied_youtube">क्लिपबोर्ड पर YouTube अध्याय कॉपी किए गए।</string>
     <string name="msg_cue_stamped">%2$s पर %1$s स्टैम्प किया गया</string>
     <string name="msg_ai_polished">%1$d अध्याय शीर्षकों को पॉलिश किया गया।</string>

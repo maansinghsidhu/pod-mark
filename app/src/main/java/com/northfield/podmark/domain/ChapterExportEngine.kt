@@ -161,8 +161,8 @@ object ChapterExportEngine {
         }
         return runCatching {
             val doc = jsonFormat.decodeFromString<Podcasting20ChaptersDocument>(rawJson)
-            if (doc.chapters.size > MAX_IMPORT_ITEMS) {
-                throw IllegalArgumentException("Import exceeds 500 chapter limit.")
+            require(doc.chapters.size <= MAX_IMPORT_ITEMS) {
+                "Import exceeds 500 chapter limit."
             }
             doc.chapters.mapIndexed { idx, item ->
                 CueMarker(

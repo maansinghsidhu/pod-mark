@@ -3,7 +3,6 @@
     <string name="app_name">PodMark</string>
 
     <!-- Navigation & Status -->
-    <string name="nav_cue_deck">Dek Kuer</string> <!-- Wait, Indonesian cue deck: Dek Cue or Konsol Cue -->
     <string name="nav_cue_deck">Dek Cue</string>
     <string name="nav_sponsor">Sponsor</string>
     <string name="nav_thumb_ab">Thumb A/B</string>

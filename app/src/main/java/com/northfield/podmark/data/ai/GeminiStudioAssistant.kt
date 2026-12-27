@@ -123,30 +123,41 @@ class GeminiStudioAssistant(private val context: Context) {
     ): String {
         val analysisA = ThumbnailSafeZoneEngine.analyzeTitle(titleA)
         val analysisB = ThumbnailSafeZoneEngine.analyzeTitle(titleB)
-        val winner = when {
-            !analysisB.exceedsMobileLimit && analysisA.exceedsMobileLimit -> "Option B"
-            !analysisA.exceedsMobileLimit && analysisB.exceedsMobileLimit -> "Option A"
-            titleB.length in 24..50 && titleB.length < titleA.length -> "Option B"
-            else -> "Option A"
-        }
-        val imageNote = when {
-            imageUriA != null && imageUriB != null -> "Both custom frames staged; keep focal text left of bottom-right."
-            imageUriA != null || imageUriB != null -> "Attach a second frame for full visual contrast pairing."
-            else -> "Add photos in Slot A & Slot B for multimodal Gemini visual contrast scoring."
-        }
+        val winner = pickWinnerLabel(analysisA.exceedsMobileLimit, analysisB.exceedsMobileLimit, titleA, titleB)
+        val imageNote = buildImageNote(imageUriA, imageUriB)
         return buildString {
             appendLine("Studio Heuristic Verdict: $winner leads for mobile feed scannability.")
-            appendLine(
-                "- Title A (${analysisA.charCount}/50 mobile chars): " +
-                    if (analysisA.exceedsMobileLimit) "truncates on mobile feed." else "fits mobile feed cleanly.",
-            )
-            appendLine(
-                "- Title B (${analysisB.charCount}/50 mobile chars): " +
-                    if (analysisB.exceedsMobileLimit) "truncates on mobile feed." else "fits mobile feed cleanly.",
-            )
+            val fitA = formatFitNote(analysisA.exceedsMobileLimit)
+            val fitB = formatFitNote(analysisB.exceedsMobileLimit)
+            appendLine("- Title A (${analysisA.charCount}/50 mobile chars): $fitA")
+            appendLine("- Title B (${analysisB.charCount}/50 mobile chars): $fitB")
             appendLine("- Badge Guard ($durationBadgeText): Keep bottom-right 22% clear. $imageNote")
         }.trimEnd()
     }
+
+    private fun pickWinnerLabel(
+        exceedsA: Boolean,
+        exceedsB: Boolean,
+        titleA: String,
+        titleB: String,
+    ): String = when {
+        !exceedsB && exceedsA -> "Option B"
+        !exceedsA && exceedsB -> "Option A"
+        titleB.length in 24..50 && titleB.length < titleA.length -> "Option B"
+        else -> "Option A"
+    }
+
+    private fun buildImageNote(
+        imageUriA: String?,
+        imageUriB: String?,
+    ): String = when {
+        imageUriA != null && imageUriB != null -> "Both custom frames staged; keep focal text left of bottom-right."
+        imageUriA != null || imageUriB != null -> "Attach a second frame for full visual contrast pairing."
+        else -> "Add photos in Slot A & Slot B for multimodal Gemini visual contrast scoring."
+    }
+
+    private fun formatFitNote(exceedsLimit: Boolean): String =
+        if (exceedsLimit) "truncates on mobile feed." else "fits mobile feed cleanly."
 
     internal fun parseRefinedLines(raw: String): Map<String, String> {
         val map = mutableMapOf<String, String>()

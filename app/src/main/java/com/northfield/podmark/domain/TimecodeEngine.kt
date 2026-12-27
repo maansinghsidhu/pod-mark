@@ -6,7 +6,6 @@ object TimecodeEngine {
 
     private const val MILLIS_PER_SECOND = 1000L
     private const val SECONDS_PER_MINUTE = 60L
-    private const val MINUTES_PER_HOUR = 60L
     private const val SECONDS_PER_HOUR = 3600L
 
     fun computeElapsedMs(

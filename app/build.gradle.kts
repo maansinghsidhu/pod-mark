@@ -15,19 +15,21 @@ if (file("google-services.json").exists()) {
 }
 
 val keystorePropsFile = rootProject.file("keystore.properties")
-val keystoreProps = Properties().apply {
-    if (keystorePropsFile.exists()) {
-        FileInputStream(keystorePropsFile).use { load(it) }
+val keystoreProps =
+    Properties().apply {
+        if (keystorePropsFile.exists()) {
+            FileInputStream(keystorePropsFile).use { load(it) }
+        }
     }
-}
 
 val envKeystorePath = System.getenv("PLAY_KEYSTORE_PATH")
-val resolvedKeystoreFile = when {
-    !envKeystorePath.isNullOrBlank() -> file(envKeystorePath)
-    !keystoreProps.getProperty("storeFile").isNullOrBlank() ->
-        rootProject.file(keystoreProps.getProperty("storeFile"))
-    else -> null
-}
+val resolvedKeystoreFile =
+    when {
+        !envKeystorePath.isNullOrBlank() -> file(envKeystorePath)
+        !keystoreProps.getProperty("storeFile").isNullOrBlank() ->
+            rootProject.file(keystoreProps.getProperty("storeFile"))
+        else -> null
+    }
 val hasReleaseSigning = resolvedKeystoreFile != null && resolvedKeystoreFile.exists()
 
 android {

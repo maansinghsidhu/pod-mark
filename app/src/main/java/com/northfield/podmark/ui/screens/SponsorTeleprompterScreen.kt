@@ -39,12 +39,14 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.geometry.CornerRadius
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import com.northfield.podmark.R
 import com.northfield.podmark.domain.PaceStatus
+import com.northfield.podmark.domain.SponsorPaceMetrics
 import com.northfield.podmark.domain.SponsorScript
 import com.northfield.podmark.ui.PodMarkUiState
 import com.northfield.podmark.ui.theme.AmberCautionLight
@@ -72,12 +74,7 @@ fun SponsorTeleprompterScreen(
     modifier: Modifier = Modifier,
 ) {
     val metrics = uiState.sponsorMetrics
-    val paceColor = when (metrics.status) {
-        PaceStatus.ON_PACE, PaceStatus.READY -> BroadcastEmeraldLight
-        PaceStatus.RUSHING -> CueIndigoBright
-        PaceStatus.FALLING_BEHIND -> AmberCautionLight
-        PaceStatus.OVER_TIME -> TallyRedBright
-    }
+    val paceColor = paceStatusColor(metrics.status)
 
     LazyColumn(
         modifier = modifier
@@ -94,128 +91,13 @@ fun SponsorTeleprompterScreen(
         }
 
         item {
-            Surface(
-                shape = RoundedCornerShape(16.dp),
-                color = MaterialTheme.colorScheme.surfaceContainerLow,
-                modifier = Modifier.fillMaxWidth(),
-            ) {
-                Column(
-                    modifier = Modifier.padding(16.dp),
-                    verticalArrangement = Arrangement.spacedBy(10.dp),
-                ) {
-                    Row(
-                        modifier = Modifier.fillMaxWidth(),
-                        horizontalArrangement = Arrangement.SpaceBetween,
-                        verticalAlignment = Alignment.CenterVertically,
-                    ) {
-                        Column {
-                            Text(
-                                text = stringResource(R.string.sponsor_countdown_label),
-                                style = MaterialTheme.typography.labelMedium,
-                                color = MaterialTheme.colorScheme.onSurfaceVariant,
-                            )
-                            Text(
-                                text = String.format(Locale.US, "%.1fs", metrics.remainingSeconds),
-                                style = TimecodeHeroStyle,
-                                color = paceColor,
-                                modifier = Modifier.testTag("sponsor_countdown_value"),
-                            )
-                        }
-                        Surface(
-                            shape = RoundedCornerShape(999.dp),
-                            color = paceColor.copy(alpha = 0.16f),
-                        ) {
-                            Text(
-                                text = when (metrics.status) {
-                                    PaceStatus.READY -> stringResource(R.string.sponsor_pace_ready)
-                                    PaceStatus.ON_PACE -> stringResource(R.string.sponsor_pace_on)
-                                    PaceStatus.RUSHING -> stringResource(R.string.sponsor_pace_rushing)
-                                    PaceStatus.FALLING_BEHIND -> stringResource(R.string.sponsor_pace_behind)
-                                    PaceStatus.OVER_TIME -> stringResource(R.string.sponsor_pace_over)
-                                },
-                                style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.Bold),
-                                color = paceColor,
-                                modifier = Modifier
-                                    .padding(horizontal = 12.dp, vertical = 6.dp)
-                                    .testTag("sponsor_pace_badge"),
-                            )
-                        }
-                    }
-
-                    val trackColor = MaterialTheme.colorScheme.surfaceContainerHigh
-                    Canvas(
-                        modifier = Modifier
-                            .fillMaxWidth()
-                            .height(14.dp)
-                            .testTag("canvas_sponsor_pace_bar"),
-                    ) {
-                        drawRoundRect(
-                            color = trackColor,
-                            cornerRadius = CornerRadius(14f, 14f),
-                        )
-                        val fillW = (size.width * metrics.progressFraction.coerceIn(0f, 1f))
-                        if (fillW > 0f) {
-                            drawRoundRect(
-                                color = paceColor,
-                                topLeft = Offset.Zero,
-                                size = Size(fillW, size.height),
-                                cornerRadius = CornerRadius(14f, 14f),
-                            )
-                        }
-                    }
-
-                    Text(
-                        text = stringResource(
-                            R.string.sponsor_word_stats,
-                            metrics.wordCount,
-                            metrics.estimatedSecondsAtTargetWpm,
-                        ),
-                        style = MaterialTheme.typography.labelMedium,
-                        color = MaterialTheme.colorScheme.onSurfaceVariant,
-                        modifier = Modifier.testTag("sponsor_word_stats"),
-                    )
-
-                    Row(
-                        modifier = Modifier.fillMaxWidth(),
-                        horizontalArrangement = Arrangement.spacedBy(10.dp),
-                    ) {
-                        Button(
-                            onClick = onToggleTimer,
-                            modifier = Modifier
-                                .weight(1f)
-                                .defaultMinSize(minHeight = 48.dp)
-                                .testTag("btn_sponsor_start_pause"),
-                        ) {
-                            Icon(
-                                imageVector = if (uiState.sponsorTimerRunning) {
-                                    Icons.Rounded.Pause
-                                } else {
-                                    Icons.Rounded.PlayArrow
-                                },
-                                contentDescription = null,
-                            )
-                            Spacer(modifier = Modifier.width(6.dp))
-                            Text(
-                                if (uiState.sponsorTimerRunning) {
-                                    stringResource(R.string.action_pause)
-                                } else {
-                                    stringResource(R.string.action_start_rec)
-                                },
-                            )
-                        }
-                        OutlinedButton(
-                            onClick = onResetTimer,
-                            modifier = Modifier
-                                .defaultMinSize(minHeight = 48.dp)
-                                .testTag("btn_sponsor_reset"),
-                        ) {
-                            Icon(Icons.Rounded.Refresh, contentDescription = null)
-                            Spacer(modifier = Modifier.width(4.dp))
-                            Text(stringResource(R.string.action_reset_clock))
-                        }
-                    }
-                }
-            }
+            SponsorCountdownCard(
+                metrics = metrics,
+                paceColor = paceColor,
+                isRunning = uiState.sponsorTimerRunning,
+                onToggleTimer = onToggleTimer,
+                onResetTimer = onResetTimer,
+            )
         }
 
         item {
@@ -342,4 +224,142 @@ fun SponsorTeleprompterScreen(
             }
         }
     }
+}
+
+private fun paceStatusColor(status: PaceStatus): Color = when (status) {
+    PaceStatus.ON_PACE, PaceStatus.READY -> BroadcastEmeraldLight
+    PaceStatus.RUSHING -> CueIndigoBright
+    PaceStatus.FALLING_BEHIND -> AmberCautionLight
+    PaceStatus.OVER_TIME -> TallyRedBright
+}
+
+@Composable
+private fun SponsorCountdownCard(
+    metrics: SponsorPaceMetrics,
+    paceColor: Color,
+    isRunning: Boolean,
+    onToggleTimer: () -> Unit,
+    onResetTimer: () -> Unit,
+) {
+    Surface(
+        shape = RoundedCornerShape(16.dp),
+        color = MaterialTheme.colorScheme.surfaceContainerLow,
+        modifier = Modifier.fillMaxWidth(),
+    ) {
+        Column(
+            modifier = Modifier.padding(16.dp),
+            verticalArrangement = Arrangement.spacedBy(10.dp),
+        ) {
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.SpaceBetween,
+                verticalAlignment = Alignment.CenterVertically,
+            ) {
+                Column {
+                    Text(
+                        text = stringResource(R.string.sponsor_countdown_label),
+                        style = MaterialTheme.typography.labelMedium,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
+                    Text(
+                        text = String.format(Locale.US, "%.1fs", metrics.remainingSeconds),
+                        style = TimecodeHeroStyle,
+                        color = paceColor,
+                        modifier = Modifier.testTag("sponsor_countdown_value"),
+                    )
+                }
+                Surface(
+                    shape = RoundedCornerShape(999.dp),
+                    color = paceColor.copy(alpha = 0.16f),
+                ) {
+                    Text(
+                        text = paceBadgeLabel(metrics.status),
+                        style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.Bold),
+                        color = paceColor,
+                        modifier = Modifier
+                            .padding(horizontal = 12.dp, vertical = 6.dp)
+                            .testTag("sponsor_pace_badge"),
+                    )
+                }
+            }
+
+            val trackColor = MaterialTheme.colorScheme.surfaceContainerHigh
+            Canvas(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .height(14.dp)
+                    .testTag("canvas_sponsor_pace_bar"),
+            ) {
+                drawRoundRect(
+                    color = trackColor,
+                    cornerRadius = CornerRadius(14f, 14f),
+                )
+                val fillW = size.width * metrics.progressFraction.coerceIn(0f, 1f)
+                if (fillW > 0f) {
+                    drawRoundRect(
+                        color = paceColor,
+                        topLeft = Offset.Zero,
+                        size = Size(fillW, size.height),
+                        cornerRadius = CornerRadius(14f, 14f),
+                    )
+                }
+            }
+
+            Text(
+                text = stringResource(
+                    R.string.sponsor_word_stats,
+                    metrics.wordCount,
+                    metrics.estimatedSecondsAtTargetWpm,
+                ),
+                style = MaterialTheme.typography.labelMedium,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                modifier = Modifier.testTag("sponsor_word_stats"),
+            )
+
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.spacedBy(10.dp),
+            ) {
+                Button(
+                    onClick = onToggleTimer,
+                    modifier = Modifier
+                        .weight(1f)
+                        .defaultMinSize(minHeight = 48.dp)
+                        .testTag("btn_sponsor_start_pause"),
+                ) {
+                    Icon(
+                        imageVector = if (isRunning) Icons.Rounded.Pause else Icons.Rounded.PlayArrow,
+                        contentDescription = null,
+                    )
+                    Spacer(modifier = Modifier.width(6.dp))
+                    Text(
+                        if (isRunning) {
+                            stringResource(R.string.action_pause)
+                        } else {
+                            stringResource(R.string.action_start_rec)
+                        },
+                    )
+                }
+                OutlinedButton(
+                    onClick = onResetTimer,
+                    modifier = Modifier
+                        .defaultMinSize(minHeight = 48.dp)
+                        .testTag("btn_sponsor_reset"),
+                ) {
+                    Icon(Icons.Rounded.Refresh, contentDescription = null)
+                    Spacer(modifier = Modifier.width(4.dp))
+                    Text(stringResource(R.string.action_reset_clock))
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun paceBadgeLabel(status: PaceStatus): String = when (status) {
+    PaceStatus.READY -> stringResource(R.string.sponsor_pace_ready)
+    PaceStatus.ON_PACE -> stringResource(R.string.sponsor_pace_on)
+    PaceStatus.RUSHING -> stringResource(R.string.sponsor_pace_rushing)
+    PaceStatus.FALLING_BEHIND -> stringResource(R.string.sponsor_pace_behind)
+    PaceStatus.OVER_TIME -> stringResource(R.string.sponsor_pace_over)
 }
