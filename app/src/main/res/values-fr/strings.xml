@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PodMark</string>
+
+    <!-- Navigation & Status -->
+    <string name="nav_cue_deck">Console de repérage</string>
+    <string name="nav_sponsor">Sponsor</string>
+    <string name="nav_thumb_ab">Miniature A/B</string>
+    <string name="nav_studio">Studio</string>
+    <string name="status_rec">REC</string>
+    <string name="status_paused">PAUSE</string>
+    <string name="status_standby">PRÊT</string>
+    <string name="tier_free">GRATUIT</string>
+    <string name="tier_pro">PRO</string>
+
+    <!-- Shortcuts, Tile, Notification, Widget -->
+    <string name="shortcut_cue_short">Console de repérage</string>
+    <string name="shortcut_cue_long">Ouvrir la console de repérage en direct</string>
+    <string name="shortcut_sponsor_short">Minuteur sponsor</string>
+    <string name="shortcut_sponsor_long">Ouvrir le minuteur de lecture sponsor</string>
+    <string name="tile_drop_cue_label">Marquer un repère PodMark</string>
+    <string name="tile_tap_to_cue">Appuyer pour marquer</string>
+    <string name="tile_stamped_cue_label">Repère de chapitre rapide</string>
+    <string name="tile_stamped_feedback">Marqué %1$s</string>
+    <string name="notification_channel_name">Console de repérage en direct</string>
+    <string name="notification_channel_desc">Commandes de repérage sur l\'écran de verrouillage pendant l\'enregistrement</string>
+    <string name="notification_recording_live">En direct • %1$s</string>
+    <string name="notification_recording_paused">En pause • %1$s</string>
+    <string name="notification_action_chapter">+ Chapitre</string>
+    <string name="notification_action_retake">À refaire</string>
+    <string name="widget_description">Nombre de repères en direct et lancement rapide du studio</string>
+    <string name="widget_cues_last">%1$d repères • Dernier : %2$s</string>
+
+    <!-- Live Cue Deck -->
+    <string name="cue_console_title">Console d\'enregistrement en direct</string>
+    <string name="action_start_rec">Démarrer Rec</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">Reprendre</string>
+    <string name="action_reset_clock">Réinitialiser</string>
+    <string name="cue_label_hint">Libellé optionnel (ex. Matériel audio)</string>
+    <string name="cue_matrix_title">Repères tactiles style Stream-Deck</string>
+    <string name="cue_cat_chapter">Chapitre</string>
+    <string name="cue_cat_retake">À refaire</string>
+    <string name="cue_cat_broll">B-Roll</string>
+    <string name="cue_cat_sponsor">Sponsor</string>
+    <string name="cue_cat_hook">Accroche</string>
+    <string name="cue_cat_cut">Coupe</string>
+    <string name="cue_default_chapter">Nouveau chapitre</string>
+    <string name="cue_default_retake">Prise à refaire</string>
+    <string name="cue_default_broll">Insérer B-Roll</string>
+    <string name="cue_default_sponsor">Lecture sponsor</string>
+    <string name="cue_default_hook">Accroche Short</string>
+    <string name="cue_default_cut">Coupe de rognage</string>
+    <string name="cue_timeline_title">Chronologie des repères</string>
+    <string name="cue_count_badge">%1$d repères</string>
+    <string name="cue_empty_title">Aucun repère pour l\'instant</string>
+    <string name="cue_empty_body">Appuyez sur n\'importe quel bouton Stream-Deck ci-dessus pour enregistrer un horodatage précis en millisecondes.</string>
+    <string name="cue_copy_youtube">Copier YouTube 00:00</string>
+    <string name="cue_share_markdown">Partager en Markdown</string>
+    <string name="cue_export_sheet_btn">Exportations Pro</string>
+    <string name="cue_ai_polish_btn">Amélioration IA (Pro)</string>
+    <string name="cue_undo">Annuler la suppression</string>
+    <string name="cue_edit_dialog_title">Modifier le repère</string>
+    <string name="cue_label_field">Titre du repère</string>
+    <string name="cue_note_field">Note de production</string>
+    <string name="action_save">Enregistrer</string>
+    <string name="action_cancel">Annuler</string>
+    <string name="action_delete">Supprimer</string>
+    <string name="action_close">Fermer</string>
+
+    <!-- Pro Export Sheet -->
+    <string name="export_sheet_title">Formats d\'exportation du studio</string>
+    <string name="export_yt_desc">Bloc de chapitres formaté pour YouTube 00:00</string>
+    <string name="export_pod2_title">Chapitres JSON Podcasting 2.0</string>
+    <string name="export_pod2_desc">Chapitres standard JSON 1.2.0 pour hébergeurs RSS</string>
+    <string name="export_davinci_title">EDL/CSV DaVinci Resolve</string>
+    <string name="export_davinci_desc">CSV avec repères de timecode d\'images sécurisés pour formules</string>
+    <string name="export_pdf_title">PDF de preuve de diffusion</string>
+    <string name="export_pdf_desc">Fiche de conformité du temps d\'antenne vérifiée pour les sponsors</string>
+    <string name="msg_copied_youtube">Chapitres YouTube copiés dans le presse-papiers.</string>
+    <string name="msg_cue_stamped">Marqué %1$s à %2$s</string>
+    <string name="msg_ai_polished">%1$d titres de chapitres améliorés.</string>
+
+    <!-- Sponsor Teleprompter -->
+    <string name="sponsor_header">Téléprompteur pour sponsors</string>
+    <string name="sponsor_target_slot">Créneau cible</string>
+    <string name="sponsor_target_wpm">Rythme : %1$d MPM</string>
+    <string name="sponsor_word_stats">%1$d mots • Est. %2$ds</string>
+    <string name="sponsor_countdown_label">Restant</string>
+    <string name="sponsor_pace_ready">Prêt à lire</string>
+    <string name="sponsor_pace_on">Bon rythme</string>
+    <string name="sponsor_pace_rushing">Rythme rapide</string>
+    <string name="sponsor_pace_behind">Réduire les mots</string>
+    <string name="sponsor_pace_over">Hors délai</string>
+    <string name="sponsor_script_label">Script de lecture du sponsor</string>
+    <string name="sponsor_name_label">Marque sponsor</string>
+    <string name="sponsor_save_script">Enregistrer dans le coffre (Pro)</string>
+    <string name="sponsor_log_air">Enregistrer le temps d\'antenne</string>
+    <string name="sponsor_vault_title">Lectures sponsor enregistrées</string>
+
+    <!-- Thumbnail A/B Workbench -->
+    <string name="thumb_header">Atelier de test A/B de miniatures &amp; titres</string>
+    <string name="thumb_title_a_label">Brouillon de titre A</string>
+    <string name="thumb_title_b_label">Brouillon de titre B</string>
+    <string name="thumb_mobile_limit">%1$d / 50 mobile</string>
+    <string name="thumb_desktop_limit">%1$d / 70 bureau</string>
+    <string name="thumb_mobile_trunc_warn">Tronqué sur le fil mobile</string>
+    <string name="thumb_mobile_fit_ok">Sécurisé pour le fil mobile</string>
+    <string name="thumb_pick_a">Choisir l\'image A</string>
+    <string name="thumb_pick_b">Choisir l\'image B</string>
+    <string name="thumb_scrub_label">Badge de durée : %1$s</string>
+    <string name="thumb_tv_overscan_toggle" formatted="false">Cadre overscan TV 5%</string>
+    <string name="thumb_badge_risk">Le badge en bas à droite recouvre la zone %1$s</string>
+    <string name="thumb_badge_safe">Zone sécurisée calibrée</string>
+    <string name="thumb_ai_critique_btn">Critique CTR Gemini 2.5 Flash (Pro)</string>
+    <string name="thumb_ai_running">Analyse des accroches A/B…</string>
+
+    <!-- Studio Hub, Sync, Billing & Settings -->
+    <string name="studio_header">Archive &amp; Synchronisation du studio</string>
+    <string name="studio_new_episode_btn">Nouvel épisode</string>
+    <string name="studio_new_episode_title">Créer un épisode</string>
+    <string name="studio_episode_name_hint">Titre de l\'épisode</string>
+    <string name="studio_analytics_title">Analyse du rythme des épisodes</string>
+    <string name="studio_analytics_summary">%1$d épisodes • %2$d repères totaux • %3$d lectures sponsor</string>
+    <string name="studio_pro_card_title">PodMark Pro</string>
+    <string name="studio_pro_active_desc">Toutes les exportations Pro, critique CTR Gemini &amp; synchro cloud débloquées.</string>
+    <string name="studio_pro_free_desc">Débloquez la critique Gemini 2.5 Flash, exportations JSON/EDL/PDF &amp; synchro multi-appareil.</string>
+    <string name="studio_upgrade_btn">Passer à Pro</string>
+    <string name="studio_sync_title">Synchronisation multi-appareil Google</string>
+    <string name="studio_sync_signin">Se connecter avec Google</string>
+    <string name="studio_sync_signout">Se déconnecter</string>
+    <string name="studio_sync_now">Synchroniser maintenant</string>
+    <string name="studio_sync_offline_note" formatted="false">Fonctionne 100% hors ligne. La synchro cloud est optionnelle pour Pro.</string>
+    <string name="studio_settings_title">Préférences de la console</string>
+    <string name="studio_dynamic_color">Couleurs dynamiques Material You</string>
+    <string name="studio_theme_label">Apparence</string>
+    <string name="theme_system">Système</string>
+    <string name="theme_light">Clair</string>
+    <string name="theme_dark">Sombre</string>
+    <string name="studio_pro_preview_toggle">Déboguer / Tester aperçu Pro</string>
+    <string name="studio_pro_preview_desc">Prévisualisez toutes les fonctionnalités Pro localement sans Play Billing</string>
+    <string name="studio_notif_permission">Activer la notification de repérage sur l\'écran de verrouillage</string>
+
+    <!-- Paywall Sheet -->
+    <string name="paywall_title">Débloquer PodMark Pro</string>
+    <string name="paywall_subtitle">Conçu pour les podcasts hebdomadaires &amp; les créateurs YouTube à fort CTR.</string>
+    <string name="paywall_feat_ai">Critique CTR miniature Gemini 2.5 Flash &amp; polissage des chapitres</string>
+    <string name="paywall_feat_exports">Podcasting 2.0 JSON, DaVinci Resolve CSV &amp; PDF pour sponsors</string>
+    <string name="paywall_feat_sync">Sauvegarde cloud Firestore multi-émission &amp; coffre de sponsors</string>
+    <string name="paywall_plan_yearly">Pro annuel (Meilleure offre)</string>
+    <string name="paywall_plan_monthly">Pro mensuel</string>
+    <string name="paywall_plan_lifetime">Déblocage studio à vie</string>
+    <string name="paywall_best_badge" formatted="false">ÉCONOMISEZ 50%</string>
+    <string name="paywall_restore">Restaurer les achats</string>
+</resources>

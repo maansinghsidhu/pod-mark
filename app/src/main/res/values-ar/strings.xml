@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PodMark</string>
+
+    <!-- Navigation & Status -->
+    <string name="nav_cue_deck">منصة الإشارات</string>
+    <string name="nav_sponsor">المستشهرون</string>
+    <string name="nav_thumb_ab">صورة المصغرة A/B</string>
+    <string name="nav_studio">الاستوديو</string>
+    <string name="status_rec">تسجيل</string>
+    <string name="status_paused">متوقف مؤقتاً</string>
+    <string name="status_standby">جاهز</string>
+    <string name="tier_free">مجاني</string>
+    <string name="tier_pro">احترافي</string>
+
+    <!-- Shortcuts, Tile, Notification, Widget -->
+    <string name="shortcut_cue_short">منصة الإشارات</string>
+    <string name="shortcut_cue_long">فتح منصة الإشارات المباشرة</string>
+    <string name="shortcut_sponsor_short">مؤقت الراعي</string>
+    <string name="shortcut_sponsor_long">فتح مؤقت قراءة الراعي</string>
+    <string name="tile_drop_cue_label">إضافة إشارة PodMark</string>
+    <string name="tile_tap_to_cue">انقر لإضافة إشارة</string>
+    <string name="tile_stamped_cue_label">إشارة فصل سريعة</string>
+    <string name="tile_stamped_feedback">تم حفظ %1$s</string>
+    <string name="notification_channel_name">وحدة التحكم بالإشارات</string>
+    <string name="notification_channel_desc">تحكم بإشارات شاشة القفل أثناء التسجيل</string>
+    <string name="notification_recording_live">مباشر • %1$s</string>
+    <string name="notification_recording_paused">متوقف • %1$s</string>
+    <string name="notification_action_chapter">+ فصل</string>
+    <string name="notification_action_retake">إعادة التسجيل</string>
+    <string name="widget_description">عداد إشارات الحلقة وتشغيل الاستوديو السريع</string>
+    <string name="widget_cues_last">%1$d إشارة • الأخير %2$s</string>
+
+    <!-- Live Cue Deck -->
+    <string name="cue_console_title">وحدة تحكم التسجيل المباشر</string>
+    <string name="action_start_rec">بدء التسجيل</string>
+    <string name="action_pause">إيقاف مؤقت</string>
+    <string name="action_resume">استئناف</string>
+    <string name="action_reset_clock">إعادة ضبط</string>
+    <string name="cue_label_hint">عنوان إشارة اختياري (مثل: تفاصيل المعدات)</string>
+    <string name="cue_matrix_title">إشارات سطح المكتب اللمسية</string>
+    <string name="cue_cat_chapter">فصل</string>
+    <string name="cue_cat_retake">إعادة</string>
+    <string name="cue_cat_broll">لقطة أرشيفية</string>
+    <string name="cue_cat_sponsor">مستشهر</string>
+    <string name="cue_cat_hook">خطاب تشويقي</string>
+    <string name="cue_cat_cut">علامة قص</string>
+    <string name="cue_default_chapter">فصل جديد</string>
+    <string name="cue_default_retake">تتطلب إعادة</string>
+    <string name="cue_default_broll">إدراج لقطة أرشيفية</string>
+    <string name="cue_default_sponsor">قراءة الراعي</string>
+    <string name="cue_default_hook">مقطع تشويقي قصير</string>
+    <string name="cue_default_cut">قص وتهذيب</string>
+    <string name="cue_timeline_title">الخط الزمني لإشارات الحلقة</string>
+    <string name="cue_count_badge">%1$d إشارة</string>
+    <string name="cue_empty_title">لم يتم حفظ أي إشارات بعد</string>
+    <string name="cue_empty_body">انقر فوق أي زر أعلاه لتسجيل طابع زمني بدقة الجزء من الألف من الثانية.</string>
+    <string name="cue_copy_youtube">نسخ يوتيوب 00:00</string>
+    <string name="cue_share_markdown">مشاركة بتنسيق Markdown</string>
+    <string name="cue_export_sheet_btn">الصادرات الاحترافية</string>
+    <string name="cue_ai_polish_btn">تحسين ذكي (احترافي)</string>
+    <string name="cue_undo">تراجع عن الحذف</string>
+    <string name="cue_edit_dialog_title">تعديل علامة الإشارة</string>
+    <string name="cue_label_field">عنوان الإشارة</string>
+    <string name="cue_note_field">ملاحظة إنتاجية</string>
+    <string name="action_save">حفظ</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_close">إغلاق</string>
+
+    <!-- Pro Export Sheet -->
+    <string name="export_sheet_title">تنسيقات تصدير الاستوديو</string>
+    <string name="export_yt_desc">كتلة فصول يوتيوب منسقة 00:00</string>
+    <string name="export_pod2_title">فصول Podcasting 2.0 بصيغة JSON</string>
+    <string name="export_pod2_desc">فصول قياسية 1.2.0 لمستضيفي RSS</string>
+    <string name="export_davinci_title">DaVinci Resolve EDL/CSV</string>
+    <string name="export_davinci_desc">ملف CSV آمن للصيغ وعلامات التوقيت الزمني</string>
+    <string name="export_pdf_title">شهادة إثبات البث للمستشهر PDF</string>
+    <string name="export_pdf_desc">تقرير الامتثال لوقت البث معتمد للمستشهرين</string>
+    <string name="msg_copied_youtube">تم نسخ فصول يوتيوب إلى الحافظة.</string>
+    <string name="msg_cue_stamped">تم حفظ %1$s في %2$s</string>
+    <string name="msg_ai_polished">تم تحسين عناوين %1$d فصل.</string>
+
+    <!-- Sponsor Teleprompter -->
+    <string name="sponsor_header">جهاز التلقين لقراءات المستشهرين</string>
+    <string name="sponsor_target_slot">الفتحة المستهدفة</string>
+    <string name="sponsor_target_wpm">السرعة: %1$d كلمة/دقيقة</string>
+    <string name="sponsor_word_stats">%1$d كلمة • تقدير %2$d ثانية</string>
+    <string name="sponsor_countdown_label">المتبقي</string>
+    <string name="sponsor_pace_ready">جاهز للقراءة</string>
+    <string name="sponsor_pace_on">السرعة مثالية</string>
+    <string name="sponsor_pace_rushing">سرعة عالية</string>
+    <string name="sponsor_pace_behind">اختصر الكلمات</string>
+    <string name="sponsor_pace_over">تجاوز الوقت المخصص</string>
+    <string name="sponsor_script_label">نص قراءة المستشهر</string>
+    <string name="sponsor_name_label">اسم العلامة التجارية</string>
+    <string name="sponsor_save_script">حفظ في الخزنة (احترافي)</string>
+    <string name="sponsor_log_air">تسجيل وقت البث</string>
+    <string name="sponsor_vault_title">قراءات المستشهرين المحفوظة</string>
+
+    <!-- Thumbnail A/B Workbench -->
+    <string name="thumb_header">منصة اختبار الصور المصغرة والعناوين A/B</string>
+    <string name="thumb_title_a_label">مسودة العنوان A</string>
+    <string name="thumb_title_b_label">مسودة العنوان B</string>
+    <string name="thumb_mobile_limit">%1$d / 50 للهواتف</string>
+    <string name="thumb_desktop_limit">%1$d / 70 لسطح المكتب</string>
+    <string name="thumb_mobile_trunc_warn">يتم قطع العنوان على الهواتف</string>
+    <string name="thumb_mobile_fit_ok">آمن لعرض الهواتف</string>
+    <string name="thumb_pick_a">اختيار الإطار A</string>
+    <string name="thumb_pick_b">اختيار الإطار B</string>
+    <string name="thumb_scrub_label">شارة مدة العرض: %1$s</string>
+    <string name="thumb_tv_overscan_toggle" formatted="false">إطار تجاوز شاشات التلفزيون 5%</string>
+    <string name="thumb_badge_risk">الشارة في أسفل اليمين تغطي منطقة %1$s</string>
+    <string name="thumb_badge_safe">منطقة الآمان معايرة بنجاح</string>
+    <string name="thumb_ai_critique_btn">نقد معدل النقر Gemini 2.5 Flash (احترافي)</string>
+    <string name="thumb_ai_running">جاري تحليل المقاطع التشويقية…</string>
+
+    <!-- Studio Hub, Sync, Billing & Settings -->
+    <string name="studio_header">أرشيف الاستوديو والمزامنة</string>
+    <string name="studio_new_episode_btn">حلقة جديدة</string>
+    <string name="studio_new_episode_title">إنشاء حلقة</string>
+    <string name="studio_episode_name_hint">عنوان الحلقة</string>
+    <string name="studio_analytics_title">تحليلات إيقاع الحلقة</string>
+    <string name="studio_analytics_summary">%1$d حلقة • %2$d إشارة إجمالية • %3$d قراءة مستشهر</string>
+    <string name="studio_pro_card_title">PodMark الاحترافي</string>
+    <string name="studio_pro_active_desc">تم فتح جميع الصادرات الاحترافية، ونقد CTR، ومزامنة السحابية.</string>
+    <string name="studio_pro_free_desc">افتح نقد Gemini 2.5 Flash، وصادرات JSON/EDL/PDF والمزامنة عبر الأجهزة.</string>
+    <string name="studio_upgrade_btn">الترقية إلى النسخة الاحترافية</string>
+    <string name="studio_sync_title">مزامنة جوجل بين الأجهزة</string>
+    <string name="studio_sync_signin">تسجيل الدخول باستخدام جوجل</string>
+    <string name="studio_sync_signout">تسجيل الخروج</string>
+    <string name="studio_sync_now">مزامنة الآن</string>
+    <string name="studio_sync_offline_note" formatted="false">يعمل بدون إنترنت تماماً. المزامنة السحابية اختيارية للنسخة الاحترافية.</string>
+    <string name="studio_settings_title">تفضيلات وحدة التحكم</string>
+    <string name="studio_dynamic_color">الألوان الديناميكية Material You</string>
+    <string name="studio_theme_label">المظهر</string>
+    <string name="theme_system">النظام</string>
+    <string name="theme_light">فاتح</string>
+    <string name="theme_dark">داكن</string>
+    <string name="studio_pro_preview_toggle">تجربة / اختبار النسخة الاحترافية</string>
+    <string name="studio_pro_preview_desc">معاينة جميع الميزات الاحترافية محلياً بدون نظام فوترة جوجل</string>
+    <string name="studio_notif_permission">تفعيل إشعارات الإشارات على شاشة القفل</string>
+
+    <!-- Paywall Sheet -->
+    <string name="paywall_title">فتح نسخة PodMark الاحترافية</string>
+    <string name="paywall_subtitle">مصمم خصيصاً لمنتجي البودكاست وصناع المحتوى على يوتيوب.</string>
+    <string name="paywall_feat_ai">نقد معدل النقر للصور المصغرة وتلميع الفصول عبر Gemini 2.5 Flash</string>
+    <string name="paywall_feat_exports">دعم Podcasting 2.0 JSON وفهارس DaVinci Resolve ومستندات PDF</string>
+    <string name="paywall_feat_sync">نسخ احتياطي سحابي متعدد العروض وخزنة للمستشهرين</string>
+    <string name="paywall_plan_yearly">الاشتراك السنوي (الأفضل قيمة)</string>
+    <string name="paywall_plan_monthly">الاشتراك الشهري</string>
+    <string name="paywall_plan_lifetime">فتح الاستوديو مدى الحياة</string>
+    <string name="paywall_best_badge" formatted="false">وفر 50%</string>
+    <string name="paywall_restore">استعادة المشتريات</string>
+</resources>

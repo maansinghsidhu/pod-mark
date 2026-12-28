@@ -1,0 +1,22 @@
+PodMark es una consola de estudio de grabación creada para podcasters y creadores de YouTube que buscan marcas de tiempo exactas sin frustrantes raspadores web de transcripciones.
+
+CONSOLA TÁCTIL DE CUES ESTILO STREAM-DECK (VERSIÓN GRATUITA 100% OFFLINE)
+• Marca con un toque capítulos precisos en milisegundos, tomas a repetir, B-Rolls, menciones de patrocinadores, ganchos y cortes.
+• Envía cues directamente desde tu pantalla de bloqueo o mosaico de ajustes rápidos de Android sin desbloquear el teléfono.
+• Autoformatea bloques de capítulos limpios para YouTube (añadiendo automáticamente 00:00 Intro al principio) y comparte notas en Markdown en un toque.
+
+TELEPROMPTER PARA PATROCINADORES Y CUENTA ATRÁS WPM
+• Selecciona bloques de anuncios de 30s, 45s, 60s o 90s, ajusta tu velocidad objetivo (110–190 PPM) y sigue las barras de ritmo en directo.
+• Registra la duración exacta del tiempo en emisión cumplido para cada patrocinador.
+
+BANCO DE PRUEBAS A/B DE MINIATURAS Y TÍTULOS DE YOUTUBE
+• Compara títulos provisionales A y B frente a los límites de truncamiento en feeds móviles (50 caracteres) y de escritorio (70 caracteres).
+• Desliza el lienzo interactivo de zona segura para comprobar dónde la pastilla de duración de YouTube o el overscan del 5% en TV recortan texto clave.
+
+PODMARK PRO
+• Crítica CTR de miniaturas con Gemini 2.5 Flash y optimización SEO de títulos de capítulos.
+• Exportaciones de Capítulos JSON Podcasting 2.0, marcadores EDL/CSV para DaVinci Resolve y PDF de comprobante para patrocinadores.
+• Respaldo y sincronización en la nube multi-show mediante inicio de sesión opcional con Google y Firestore aislado por inquilino.
+
+PROMESA DE PRIVACIDAD
+• Sin anuncios, sin SDKs de rastreo, sin muro de inicio de sesión obligatorio. Funciona completamente offline.

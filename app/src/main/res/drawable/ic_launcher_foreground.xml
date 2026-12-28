@@ -1,0 +1,26 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Dark studio console bezel -->
+    <path
+        android:fillColor="#111318"
+        android:pathData="M0,0h108v108h-108z" />
+    <!-- Subtle studio grid lines -->
+    <path
+        android:fillColor="#1F232C"
+        android:pathData="M24,24h60v60h-60z" />
+    <!-- Tally Crimson cue ring -->
+    <path
+        android:fillColor="#FF4D4F"
+        android:pathData="M54,30a24,24 0 1,0 0,48a24,24 0 1,0 0,-48zM54,38a16,16 0 1,1 0,32a16,16 0 1,1 0,-32z" />
+    <!-- Cue Indigo vertical marker needle -->
+    <path
+        android:fillColor="#5B6CFF"
+        android:pathData="M52,22h4v64h-4z" />
+    <!-- Center hot-dot -->
+    <path
+        android:fillColor="#F8F9FC"
+        android:pathData="M54,48a6,6 0 1,0 0,12a6,6 0 1,0 0,-12z" />
+</vector>

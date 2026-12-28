@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PodMark</string>
+
+    <!-- Navigation & Status -->
+    <string name="nav_cue_deck">Cue Deck</string>
+    <string name="nav_sponsor">Sponsor</string>
+    <string name="nav_thumb_ab">Thumb A/B</string>
+    <string name="nav_studio">Studio</string>
+    <string name="status_rec">REC</string>
+    <string name="status_paused">PAUSED</string>
+    <string name="status_standby">STANDBY</string>
+    <string name="tier_free">FREE</string>
+    <string name="tier_pro">PRO</string>
+
+    <!-- Shortcuts, Tile, Notification, Widget -->
+    <string name="shortcut_cue_short">Cue Deck</string>
+    <string name="shortcut_cue_long">Open Live Cue Deck</string>
+    <string name="shortcut_sponsor_short">Sponsor Timer</string>
+    <string name="shortcut_sponsor_long">Open Sponsor Read Timer</string>
+    <string name="tile_drop_cue_label">Drop PodMark Cue</string>
+    <string name="tile_tap_to_cue">Tap to drop cue</string>
+    <string name="tile_stamped_cue_label">Quick Tile Chapter Cue</string>
+    <string name="tile_stamped_feedback">Stamped %1$s</string>
+    <string name="notification_channel_name">Live Cue Console</string>
+    <string name="notification_channel_desc">Lock-screen cue marker controls while recording</string>
+    <string name="notification_recording_live">Live Session • %1$s</string>
+    <string name="notification_recording_paused">Paused • %1$s</string>
+    <string name="notification_action_chapter">+ Chapter</string>
+    <string name="notification_action_retake">Retake</string>
+    <string name="widget_description">Live episode cue count and studio quick-launch</string>
+    <string name="widget_cues_last">%1$d cues • Last %2$s</string>
+
+    <!-- Live Cue Deck -->
+    <string name="cue_console_title">Live Recording Console</string>
+    <string name="action_start_rec">Start Rec</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">Resume</string>
+    <string name="action_reset_clock">Reset</string>
+    <string name="cue_label_hint">Optional cue label (e.g. Gear Breakdown)</string>
+    <string name="cue_matrix_title">Tactile Stream-Deck Cues</string>
+    <string name="cue_cat_chapter">Chapter</string>
+    <string name="cue_cat_retake">Retake</string>
+    <string name="cue_cat_broll">B-Roll</string>
+    <string name="cue_cat_sponsor">Sponsor</string>
+    <string name="cue_cat_hook">Clip Hook</string>
+    <string name="cue_cat_cut">Cut Mark</string>
+    <string name="cue_default_chapter">New Chapter</string>
+    <string name="cue_default_retake">Retake Needed</string>
+    <string name="cue_default_broll">Insert B-Roll</string>
+    <string name="cue_default_sponsor">Sponsor Read</string>
+    <string name="cue_default_hook">Shorts Clip Hook</string>
+    <string name="cue_default_cut">Trim Cut</string>
+    <string name="cue_timeline_title">Episode Cue Timeline</string>
+    <string name="cue_count_badge">%1$d cues</string>
+    <string name="cue_empty_title">No cues stamped yet</string>
+    <string name="cue_empty_body">Tap any Stream-Deck pad above to drop an exact millisecond timestamp cue.</string>
+    <string name="cue_copy_youtube">Copy YouTube 00:00</string>
+    <string name="cue_share_markdown">Share Markdown</string>
+    <string name="cue_export_sheet_btn">Pro Exports</string>
+    <string name="cue_ai_polish_btn">AI Polish (Pro)</string>
+    <string name="cue_undo">Undo Delete</string>
+    <string name="cue_edit_dialog_title">Edit Cue Marker</string>
+    <string name="cue_label_field">Cue Title</string>
+    <string name="cue_note_field">Production Note</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_close">Close</string>
+
+    <!-- Pro Export Sheet -->
+    <string name="export_sheet_title">Studio Export Formats</string>
+    <string name="export_yt_desc">Formatted YouTube 00:00 chapter block</string>
+    <string name="export_pod2_title">Podcasting 2.0 JSON Chapters</string>
+    <string name="export_pod2_desc">Standard 1.2.0 chapters JSON for RSS hosts</string>
+    <string name="export_davinci_title">DaVinci Resolve EDL/CSV</string>
+    <string name="export_davinci_desc">Formula-safe frame timecode markers CSV</string>
+    <string name="export_pdf_title">Sponsor Proof-of-Air PDF</string>
+    <string name="export_pdf_desc">Verified air-time compliance sheet for sponsors</string>
+    <string name="msg_copied_youtube">Copied YouTube chapters to clipboard.</string>
+    <string name="msg_cue_stamped">Stamped %1$s at %2$s</string>
+    <string name="msg_ai_polished">Polished %1$d chapter titles.</string>
+
+    <!-- Sponsor Teleprompter -->
+    <string name="sponsor_header">Sponsor-Read Teleprompter</string>
+    <string name="sponsor_target_slot">Target Slot</string>
+    <string name="sponsor_target_wpm">Pace: %1$d WPM</string>
+    <string name="sponsor_word_stats">%1$d words • Est. %2$ds</string>
+    <string name="sponsor_countdown_label">Remaining</string>
+    <string name="sponsor_pace_ready">Ready to Read</string>
+    <string name="sponsor_pace_on">On Pace</string>
+    <string name="sponsor_pace_rushing">Fast Pace</string>
+    <string name="sponsor_pace_behind">Trim Words</string>
+    <string name="sponsor_pace_over">Over Slot</string>
+    <string name="sponsor_script_label">Sponsor Read Script</string>
+    <string name="sponsor_name_label">Sponsor Brand</string>
+    <string name="sponsor_save_script">Save to Vault (Pro)</string>
+    <string name="sponsor_log_air">Log Air Time</string>
+    <string name="sponsor_vault_title">Saved Sponsor Reads</string>
+
+    <!-- Thumbnail A/B Workbench -->
+    <string name="thumb_header">Thumbnail &amp; Title A/B Workbench</string>
+    <string name="thumb_title_a_label">Draft Title A</string>
+    <string name="thumb_title_b_label">Draft Title B</string>
+    <string name="thumb_mobile_limit">%1$d / 50 mobile</string>
+    <string name="thumb_desktop_limit">%1$d / 70 desktop</string>
+    <string name="thumb_mobile_trunc_warn">Truncates on mobile feed</string>
+    <string name="thumb_mobile_fit_ok">Mobile feed safe</string>
+    <string name="thumb_pick_a">Pick Frame A</string>
+    <string name="thumb_pick_b">Pick Frame B</string>
+    <string name="thumb_scrub_label">Scrub Duration Badge: %1$s</string>
+    <string name="thumb_tv_overscan_toggle" formatted="false">TV 5% Overscan Frame</string>
+    <string name="thumb_badge_risk">Bottom-right badge covers %1$s zone</string>
+    <string name="thumb_badge_safe">Safe zone calibrated</string>
+    <string name="thumb_ai_critique_btn">Gemini 2.5 Flash CTR Critique (Pro)</string>
+    <string name="thumb_ai_running">Analyzing A/B hooks…</string>
+
+    <!-- Studio Hub, Sync, Billing & Settings -->
+    <string name="studio_header">Studio Archive &amp; Sync</string>
+    <string name="studio_new_episode_btn">New Episode</string>
+    <string name="studio_new_episode_title">Create Episode</string>
+    <string name="studio_episode_name_hint">Episode Title</string>
+    <string name="studio_analytics_title">Episode Pacing Analytics</string>
+    <string name="studio_analytics_summary">%1$d episodes • %2$d total cues • %3$d sponsor reads</string>
+    <string name="studio_pro_card_title">PodMark Pro</string>
+    <string name="studio_pro_active_desc">All Pro exports, Gemini CTR critique &amp; cloud sync unlocked.</string>
+    <string name="studio_pro_free_desc">Unlock Gemini 2.5 Flash critique, JSON/EDL/PDF exports &amp; multi-device sync.</string>
+    <string name="studio_upgrade_btn">Upgrade to Pro</string>
+    <string name="studio_sync_title">Google Multi-Device Sync</string>
+    <string name="studio_sync_signin">Sign in with Google</string>
+    <string name="studio_sync_signout">Sign Out</string>
+    <string name="studio_sync_now">Sync Now</string>
+    <string name="studio_sync_offline_note" formatted="false">Works 100% offline. Cloud sync is optional for Pro.</string>
+    <string name="studio_settings_title">Console Preferences</string>
+    <string name="studio_dynamic_color">Material You Dynamic Color</string>
+    <string name="studio_theme_label">Appearance</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="studio_pro_preview_toggle">Debug / Test Pro Preview</string>
+    <string name="studio_pro_preview_desc">Preview all Pro capabilities locally without Play Billing</string>
+    <string name="studio_notif_permission">Enable Lock-Screen Cue Notification</string>
+
+    <!-- Paywall Sheet -->
+    <string name="paywall_title">Unlock PodMark Pro</string>
+    <string name="paywall_subtitle">Built for weekly podcasts &amp; high-CTR YouTube creators.</string>
+    <string name="paywall_feat_ai">Gemini 2.5 Flash Thumbnail CTR Critique &amp; Chapter Polish</string>
+    <string name="paywall_feat_exports">Podcasting 2.0 JSON, DaVinci Resolve CSV &amp; Sponsor PDF</string>
+    <string name="paywall_feat_sync">Multi-show Firestore cloud backup &amp; sponsor vault</string>
+    <string name="paywall_plan_yearly">Annual Pro (Best Value)</string>
+    <string name="paywall_plan_monthly">Monthly Pro</string>
+    <string name="paywall_plan_lifetime">Lifetime Studio Unlock</string>
+    <string name="paywall_best_badge" formatted="false">SAVE 50%</string>
+    <string name="paywall_restore">Restore Purchases</string>
+</resources>

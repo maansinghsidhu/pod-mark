@@ -1,0 +1,22 @@
+PodMark is a broadcast studio cue-console built for podcasters and YouTube creators who want exact timestamps without clunky web transcript scrapers.
+
+TACTILE STREAM-DECK CUE CONSOLE (100% OFFLINE FREE TIER)
+• Stamp millisecond-accurate Chapter, Retake, B-Roll, Sponsor, Clip Hook, and Cut markers with one tap.
+• Drop cues directly from your lock screen or Android Quick Settings tile without unlocking your phone mid-recording.
+• Auto-format clean YouTube 00:00 chapter blocks (automatically prepending 00:00 Intro when needed) and share Markdown show notes in one tap.
+
+SPONSOR-READ TELEPROMPTER & WPM COUNTDOWN
+• Select 30s, 45s, 60s, or 90s ad slots, tune your target speaking speed (110–190 WPM), and track live over/under pace bars while reading.
+• Log verified air-time compliance durations per sponsor.
+
+YOUTUBE THUMBNAIL & TITLE A/B WORKBENCH
+• Compare Draft A vs Draft B titles against 50-character mobile feed and 70-character desktop truncation thresholds.
+• Drag-scrub the interactive safe-zone canvas to spot where YouTube's bottom-right duration pill or TV 5% overscan clips key text.
+
+PODMARK PRO
+• Gemini 2.5 Flash Thumbnail A/B CTR Critique & SEO Chapter Title Polish.
+• Podcasting 2.0 JSON Chapters, DaVinci Resolve EDL/CSV markers, and Sponsor Proof-of-Air PDF exports.
+• Multi-show cloud backup & sync via optional Google Sign-In and tenant-isolated Firestore.
+
+PRIVACY PROMISE
+• Zero ads, zero tracking SDKs, zero mandatory login wall. Works completely offline.

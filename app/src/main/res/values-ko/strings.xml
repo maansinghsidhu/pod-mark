@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PodMark</string>
+
+    <!-- Navigation & Status -->
+    <string name="nav_cue_deck">큐 덱</string>
+    <string name="nav_sponsor">스폰서</string>
+    <string name="nav_thumb_ab">썸네일 A/B</string>
+    <string name="nav_studio">스튜디오</string>
+    <string name="status_rec">녹음중</string>
+    <string name="status_paused">일시중지</string>
+    <string name="status_standby">대기중</string>
+    <string name="tier_free">무료</string>
+    <string name="tier_pro">프로</string>
+
+    <!-- Shortcuts, Tile, Notification, Widget -->
+    <string name="shortcut_cue_short">큐 덱</string>
+    <string name="shortcut_cue_long">라이브 큐 덱 열기</string>
+    <string name="shortcut_sponsor_short">스폰서 타이머</string>
+    <string name="shortcut_sponsor_long">스폰서 리드 타이머 열기</string>
+    <string name="tile_drop_cue_label">PodMark 큐 추가</string>
+    <string name="tile_tap_to_cue">탭하여 큐 추가</string>
+    <string name="tile_stamped_cue_label">빠른 타일 챕터 큐</string>
+    <string name="tile_stamped_feedback">%1$s 스탬프 완료</string>
+    <string name="notification_channel_name">라이브 큐 콘솔</string>
+    <string name="notification_channel_desc">녹음 중 잠금 화면 큐 마커 제어</string>
+    <string name="notification_recording_live">라이브 방송 중 • %1$s</string>
+    <string name="notification_recording_paused">일시중지됨 • %1$s</string>
+    <string name="notification_action_chapter">+ 챕터</string>
+    <string name="notification_action_retake">다시 촬영</string>
+    <string name="widget_description">라이브 에피소드 큐 개수 및 스튜디오 빠른 실행</string>
+    <string name="widget_cues_last">큐 %1$d개 • 마지막 %2$s</string>
+
+    <!-- Live Cue Deck -->
+    <string name="cue_console_title">라이브 녹음 콘솔</string>
+    <string name="action_start_rec">녹음 시작</string>
+    <string name="action_pause">일시중지</string>
+    <string name="action_resume">재개</string>
+    <string name="action_reset_clock">초기화</string>
+    <string name="cue_label_hint">선택적 큐 라벨 (예: 장비 소개)</string>
+    <string name="cue_matrix_title">택타일 스트림덱 큐 패드</string>
+    <string name="cue_cat_chapter">챕터</string>
+    <string name="cue_cat_retake">재촬영</string>
+    <string name="cue_cat_broll">B롤</string>
+    <string name="cue_cat_sponsor">스폰서</string>
+    <string name="cue_cat_hook">클립 훅</string>
+    <string name="cue_cat_cut">컷 마크</string>
+    <string name="cue_default_chapter">새 챕터</string>
+    <string name="cue_default_retake">재촬영 필요</string>
+    <string name="cue_default_broll">B롤 삽입</string>
+    <string name="cue_default_sponsor">스폰서 광고</string>
+    <string name="cue_default_hook">쇼츠 클립 훅</string>
+    <string name="cue_default_cut">트림 컷</string>
+    <string name="cue_timeline_title">에피소드 큐 타임라인</string>
+    <string name="cue_count_badge">큐 %1$d개</string>
+    <string name="cue_empty_title">아직 스탬프된 큐가 없습니다</string>
+    <string name="cue_empty_body">위의 스트림덱 패드를 탭하여 밀리초 단위의 정확한 타임스탬프 큐를 추가하세요.</string>
+    <string name="cue_copy_youtube">YouTube 00:00 복사</string>
+    <string name="cue_share_markdown">마크다운 공유</string>
+    <string name="cue_export_sheet_btn">프로 내보내기</string>
+    <string name="cue_ai_polish_btn">AI 다듬기 (Pro)</string>
+    <string name="cue_undo">삭제 취소</string>
+    <string name="cue_edit_dialog_title">큐 마커 편집</string>
+    <string name="cue_label_field">큐 제목</string>
+    <string name="cue_note_field">제작 노트</string>
+    <string name="action_save">저장</string>
+    <string name="action_cancel">취소</string>
+    <string name="action_delete">삭제</string>
+    <string name="action_close">닫기</string>
+
+    <!-- Pro Export Sheet -->
+    <string name="export_sheet_title">스튜디오 내보내기 형식</string>
+    <string name="export_yt_desc">포맷된 YouTube 00:00 챕터 블록</string>
+    <string name="export_pod2_title">Podcasting 2.0 JSON 챕터</string>
+    <string name="export_pod2_desc">RSS 호스트용 표준 1.2.0 챕터 JSON</string>
+    <string name="export_davinci_title">DaVinci Resolve EDL / CSV</string>
+    <string name="export_davinci_desc">프레임 타임코드 마커 CSV</string>
+    <string name="export_pdf_title">스폰서 송출 증빙 PDF</string>
+    <string name="export_pdf_desc">스폰서용 검증된 방송 시간 준수 시트</string>
+    <string name="msg_copied_youtube">YouTube 챕터를 클립보드에 복사했습니다.</string>
+    <string name="msg_cue_stamped">%1$s 위치에 %2$s 스탬프 완료</string>
+    <string name="msg_ai_polished">챕터 제목 %1$d개를 다듬었습니다.</string>
+
+    <!-- Sponsor Teleprompter -->
+    <string name="sponsor_header">스폰서 원고 프롬프터</string>
+    <string name="sponsor_target_slot">목표 슬롯</string>
+    <string name="sponsor_target_wpm">속도: %1$d WPM</string>
+    <string name="sponsor_word_stats">단어 %1$d개 • 예상 %2$d초</string>
+    <string name="sponsor_countdown_label">남은 시간</string>
+    <string name="sponsor_pace_ready">읽기 준비 완료</string>
+    <string name="sponsor_pace_on">적정 속도</string>
+    <string name="sponsor_pace_rushing">빠른 속도</string>
+    <string name="sponsor_pace_behind">원고 축소</string>
+    <string name="sponsor_pace_over">시간 초과</string>
+    <string name="sponsor_script_label">스폰서 광고 원고</string>
+    <string name="sponsor_name_label">스폰서 브랜드</string>
+    <string name="sponsor_save_script">볼트에 저장 (Pro)</string>
+    <string name="sponsor_log_air">방송 시간 기록</string>
+    <string name="sponsor_vault_title">저장된 스폰서 원고</string>
+
+    <!-- Thumbnail A/B Workbench -->
+    <string name="thumb_header">썸네일 &amp; 제목 A/B 워크벤치</string>
+    <string name="thumb_title_a_label">제목 A안</string>
+    <string name="thumb_title_b_label">제목 B안</string>
+    <string name="thumb_mobile_limit">모바일 %1$d / 50</string>
+    <string name="thumb_desktop_limit">데스크톱 %1$d / 70</string>
+    <string name="thumb_mobile_trunc_warn">모바일 피드에서 잘립니다</string>
+    <string name="thumb_mobile_fit_ok">모바일 피드 적합</string>
+    <string name="thumb_pick_a">프레임 A 선택</string>
+    <string name="thumb_pick_b">프레임 B 선택</string>
+    <string name="thumb_scrub_label">스크럽 재생 시간 배지: %1$s</string>
+    <string name="thumb_tv_overscan_toggle" formatted="false">TV 5% 오버스캔 프레임</string>
+    <string name="thumb_badge_risk">우측 하단 배지가 %1$s 영역을 가립니다</string>
+    <string name="thumb_badge_safe">세이프 존 보정됨</string>
+    <string name="thumb_ai_critique_btn">Gemini 2.5 Flash CTR 분석 (Pro)</string>
+    <string name="thumb_ai_running">A/B 훅 분석 중…</string>
+
+    <!-- Studio Hub, Sync, Billing & Settings -->
+    <string name="studio_header">스튜디오 보관함 &amp; 동기화</string>
+    <string name="studio_new_episode_btn">새 에피소드</string>
+    <string name="studio_new_episode_title">에피소드 생성</string>
+    <string name="studio_episode_name_hint">エ피소드 제목</string>
+    <string name="studio_analytics_title">エ피소드 페이스 분석</string>
+    <string name="studio_analytics_summary">에피소드 %1$d개 • 총 큐 %2$d개 • 스폰서 광고 %3$d개</string>
+    <string name="studio_pro_card_title">PodMark Pro</string>
+    <string name="studio_pro_active_desc">모든 프로 내보내기, Gemini CTR 분석 및 클라우드 동기화 해제됨.</string>
+    <string name="studio_pro_free_desc">Gemini 2.5 Flash 분석, JSON/EDL/PDF 내보내기 및 멀티 기기 동기화 해제.</string>
+    <string name="studio_upgrade_btn">Pro로 업그레이드</string>
+    <string name="studio_sync_title">Google 멀티 기기 동기화</string>
+    <string name="studio_sync_signin">Google 계정으로 로그인</string>
+    <string name="studio_sync_signout">로그아웃</string>
+    <string name="studio_sync_now">지금 동기화</string>
+    <string name="studio_sync_offline_note" formatted="false">100% 오프라인 작동. 클라우드 동기화는 Pro 사용자 선택 사항입니다.</string>
+    <string name="studio_settings_title">콘솔 환경설정</string>
+    <string name="studio_dynamic_color">Material You 다이나믹 컬러</string>
+    <string name="studio_theme_label">화면 테마</string>
+    <string name="theme_system">시스템 설정</string>
+    <string name="theme_light">라이트 모드</string>
+    <string name="theme_dark">다크 모드</string>
+    <string name="studio_pro_preview_toggle">Pro 프리뷰 디버그 / 테스트</string>
+    <string name="studio_pro_preview_desc">결제 없이 로컬에서 모든 Pro 기능 미리보기</string>
+    <string name="studio_notif_permission">잠금 화면 큐 알림 활성화</string>
+
+    <!-- Paywall Sheet -->
+    <string name="paywall_title">PodMark Pro 잠금 해제</string>
+    <string name="paywall_subtitle">주간 포케스터 및 고CTR 유튜브 크리에이터를 위해 제작되었습니다.</string>
+    <string name="paywall_feat_ai">Gemini 2.5 Flash 썸네일 CTR 분석 &amp; 챕터 다듬기</string>
+    <string name="paywall_feat_exports">Podcasting 2.0 JSON, DaVinci Resolve CSV &amp; 스폰서 PDF</string>
+    <string name="paywall_feat_sync">다중 쇼 Firestore 클라우드 백업 &amp; 스폰서 볼트</string>
+    <string name="paywall_plan_yearly">연간 Pro (최고 가성비)</string>
+    <string name="paywall_plan_monthly">월간 Pro</string>
+    <string name="paywall_plan_lifetime">스튜디오 평생 이용권</string>
+    <string name="paywall_best_badge" formatted="false">50% 할인</string>
+    <string name="paywall_restore">구매 복원</string>
+</resources>

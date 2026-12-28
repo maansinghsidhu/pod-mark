@@ -1,0 +1,4 @@
+• Console de repérage tactile live & raccourcis sur écran de verrouillage.
+• Téléprompteur avec contrôle de rythme WPM pour les sponsors.
+• Atelier de test A/B pour miniatures et titres YouTube avec vérification des zones sécurisées.
+• Exportations Pro (JSON, EDL, CSV, PDF) & analyses Gemini Flash.
