@@ -1,0 +1,16 @@
+appId: com.northfield.podmark
+---
+- launchApp
+- tapOn:
+    id: "nav_sponsor"
+- assertVisible:
+    id: "screen_sponsor"
+- tapOn:
+    id: "chip_slot_60s"
+- tapOn:
+    id: "btn_sponsor_start_pause"
+- assertVisible:
+    id: "canvas_sponsor_pace_bar"
+- takeScreenshot: maestro-artifacts/02-sponsor-countdown
+- tapOn:
+    id: "btn_sponsor_reset"

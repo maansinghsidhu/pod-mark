@@ -369,6 +369,7 @@ fun StudioHubScreen(
         var titleDraft by remember { mutableStateOf("") }
         AlertDialog(
             onDismissRequest = { showNewEpisodeDialog = false },
+            modifier = Modifier.semantics { testTagsAsResourceId = true },
             title = { Text(stringResource(R.string.studio_new_episode_title)) },
             text = {
                 Column(modifier = Modifier.semantics { testTagsAsResourceId = true }) {

@@ -1,7 +1,7 @@
 # PodMark R8 Full-Mode Keep Rules
 
 # Kotlinx Serialization
--keepattributes *Annotation*, InnerClasses
+-keepattributes *Annotation*, InnerClasses, EnclosingMethod, Signature
 -dontnote kotlinx.serialization.AnnotationsKt
 -keepclassmembers class kotlinx.serialization.json.** {
     *** Companion;
@@ -18,7 +18,9 @@
 }
 
 # Room & AndroidViewModel
--keep class * extends androidx.room.RoomDatabase
+-keep class * extends androidx.room.RoomDatabase {
+    <init>();
+}
 -keep @androidx.room.Entity class *
 -keepclassmembers class * extends androidx.lifecycle.AndroidViewModel {
     public <init>(android.app.Application, ...);
@@ -32,7 +34,14 @@
 -keep class com.google.android.libraries.identity.googleid.** { *; }
 -keep class com.google.android.gms.auth.api.** { *; }
 
+# Jetpack Glance Widgets
+-keep public class * extends androidx.glance.appwidget.GlanceAppWidget {
+    <init>();
+}
+-keep public class * extends androidx.glance.appwidget.GlanceAppWidgetReceiver {
+    <init>();
+}
+
 # Firebase AI Logic & Firestore
 -keep class com.google.firebase.ai.** { *; }
 -keep class com.google.firebase.firestore.** { *; }
--keepattributes Signature

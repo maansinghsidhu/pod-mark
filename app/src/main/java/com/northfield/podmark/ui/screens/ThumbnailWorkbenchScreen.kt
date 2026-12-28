@@ -33,6 +33,7 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.luminance
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
@@ -43,8 +44,8 @@ import com.northfield.podmark.domain.ThumbnailSafeZoneEngine
 import com.northfield.podmark.domain.TimecodeEngine
 import com.northfield.podmark.ui.PodMarkUiState
 import com.northfield.podmark.ui.components.ThumbnailSafeZoneCanvas
+import com.northfield.podmark.ui.theme.AmberCautionDark
 import com.northfield.podmark.ui.theme.AmberCautionLight
-import com.northfield.podmark.ui.theme.BroadcastEmeraldLight
 
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
@@ -54,6 +55,8 @@ fun ThumbnailWorkbenchScreen(
     onRunAiCritique: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
+    val isDark = MaterialTheme.colorScheme.surface.luminance() < 0.5f
+    val cautionColor = if (isDark) AmberCautionDark else AmberCautionLight
     val exp = uiState.thumbnailExperiment
     val analysisA = ThumbnailSafeZoneEngine.analyzeTitle(exp.titleA)
     val analysisB = ThumbnailSafeZoneEngine.analyzeTitle(exp.titleB)
@@ -129,7 +132,11 @@ fun ThumbnailWorkbenchScreen(
                             stringResource(R.string.thumb_badge_safe)
                         },
                         style = MaterialTheme.typography.bodySmall,
-                        color = if (safeZone.badgeOverlapRisk) AmberCautionLight else BroadcastEmeraldLight,
+                        color = if (safeZone.badgeOverlapRisk) {
+                            cautionColor
+                        } else {
+                            MaterialTheme.colorScheme.tertiary
+                        },
                     )
                     Row(
                         modifier = Modifier.fillMaxWidth(),
@@ -196,6 +203,7 @@ fun ThumbnailWorkbenchScreen(
                 value = exp.titleA,
                 fieldTag = "input_title_a",
                 analysis = analysisA,
+                cautionColor = cautionColor,
                 onValueChange = { txt -> onUpdateExperiment { it.copy(titleA = txt.take(100)) } },
             )
         }
@@ -206,6 +214,7 @@ fun ThumbnailWorkbenchScreen(
                 value = exp.titleB,
                 fieldTag = "input_title_b",
                 analysis = analysisB,
+                cautionColor = cautionColor,
                 onValueChange = { txt -> onUpdateExperiment { it.copy(titleB = txt.take(100)) } },
             )
         }
@@ -262,6 +271,7 @@ private fun TitleVariantCard(
     value: String,
     fieldTag: String,
     analysis: com.northfield.podmark.domain.TitleAnalysis,
+    cautionColor: androidx.compose.ui.graphics.Color,
     onValueChange: (String) -> Unit,
 ) {
     Surface(
@@ -289,7 +299,11 @@ private fun TitleVariantCard(
                 Text(
                     text = stringResource(R.string.thumb_mobile_limit, analysis.charCount),
                     style = MaterialTheme.typography.labelSmall,
-                    color = if (analysis.exceedsMobileLimit) AmberCautionLight else BroadcastEmeraldLight,
+                    color = if (analysis.exceedsMobileLimit) {
+                        cautionColor
+                    } else {
+                        MaterialTheme.colorScheme.tertiary
+                    },
                 )
                 Text(
                     text = stringResource(R.string.thumb_desktop_limit, analysis.charCount),

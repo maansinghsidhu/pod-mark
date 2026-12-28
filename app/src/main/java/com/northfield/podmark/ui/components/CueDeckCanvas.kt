@@ -227,7 +227,7 @@ private fun StreamDeckPadButton(
             ) {
                 Icon(
                     imageVector = spec.icon,
-                    contentDescription = labelText,
+                    contentDescription = null,
                     tint = MaterialTheme.colorScheme.onSurface,
                     modifier = Modifier.size(20.dp),
                 )
@@ -241,7 +241,7 @@ private fun StreamDeckPadButton(
                 text = labelText,
                 style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.SemiBold),
                 color = MaterialTheme.colorScheme.onSurface,
-                maxLines = 1,
+                maxLines = 2,
                 overflow = TextOverflow.Ellipsis,
             )
         }

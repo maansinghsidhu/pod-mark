@@ -153,13 +153,18 @@ fun StudioConsoleHeader(
                 Text(
                     text = TimecodeEngine.formatStudioClock(elapsedMs),
                     style = TimecodeHeroStyle,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis,
                     color = if (isRecordingActive) {
                         MaterialTheme.colorScheme.primary
                     } else {
                         MaterialTheme.colorScheme.onSurface
                     },
-                    modifier = Modifier.testTag("studio_elapsed_clock"),
+                    modifier = Modifier
+                        .weight(1f)
+                        .testTag("studio_elapsed_clock"),
                 )
+                Spacer(modifier = Modifier.width(8.dp))
 
                 Surface(
                     shape = RoundedCornerShape(6.dp),
