@@ -404,12 +404,14 @@ class PodMarkViewModel @JvmOverloads constructor(
         targetSeconds: Int? = null,
         targetWpm: Int? = null,
     ) {
+        val currentVisibleBody = uiState.value.sponsorBodyDraft
         volatileState.update { cur ->
+            val baseBody = if (cur.sponsorDraftInitialized) cur.sponsorBodyDraft else currentVisibleBody
             cur.copy(
                 sponsorDraftInitialized = true,
                 sponsorNameDraft = sponsorName ?: cur.sponsorNameDraft,
                 sponsorTitleDraft = title ?: cur.sponsorTitleDraft,
-                sponsorBodyDraft = body ?: cur.sponsorBodyDraft,
+                sponsorBodyDraft = body ?: baseBody,
                 sponsorTargetSeconds = targetSeconds ?: cur.sponsorTargetSeconds,
                 sponsorTargetWpm = targetWpm ?: cur.sponsorTargetWpm,
             )
