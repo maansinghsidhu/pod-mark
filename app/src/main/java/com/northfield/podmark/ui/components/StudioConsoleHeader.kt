@@ -124,8 +124,7 @@ fun StudioConsoleHeader(
                 Surface(
                     modifier = Modifier
                         .clip(RoundedCornerShape(999.dp))
-                        .clickable(onClick = onTierBadgeClick)
-                        .testTag("btn_header_tier_badge"),
+                        .clickable(onClick = onTierBadgeClick),
                     color = badgeBg,
                 ) {
                     Text(
@@ -140,7 +139,9 @@ fun StudioConsoleHeader(
                         } else {
                             MaterialTheme.colorScheme.onSurfaceVariant
                         },
-                        modifier = Modifier.padding(horizontal = 12.dp, vertical = 6.dp),
+                        modifier = Modifier
+                            .padding(horizontal = 12.dp, vertical = 6.dp)
+                            .testTag("btn_header_tier_badge"),
                     )
                 }
             }

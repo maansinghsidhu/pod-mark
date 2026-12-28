@@ -15,6 +15,7 @@ appId: com.northfield.podmark
     element:
       id: "switch_pro_preview"
     direction: DOWN
+    centerElement: true
 - tapOn:
     id: "switch_pro_preview"
 - assertVisible:
@@ -26,6 +27,7 @@ appId: com.northfield.podmark
     element:
       id: "btn_ai_thumb_critique"
     direction: DOWN
+    centerElement: true
 - tapOn:
     id: "btn_ai_thumb_critique"
 - assertVisible:
