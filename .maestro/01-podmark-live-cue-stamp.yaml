@@ -1,0 +1,21 @@
+appId: com.northfield.podmark
+---
+- launchApp:
+    clearState: true
+- assertVisible:
+    id: "screen_cue_deck"
+- assertVisible:
+    id: "badge_cue_count"
+    text: "3 cues"
+- tapOn:
+    id: "input_cue_label"
+- inputText: "Studio Gear Intro"
+- hideKeyboard
+- tapOn:
+    id: "pad_cue_chapter"
+- assertVisible:
+    id: "badge_cue_count"
+    text: "4 cues"
+- tapOn:
+    id: "btn_copy_youtube"
+- takeScreenshot: maestro-artifacts/01-live-cue-deck

@@ -238,7 +238,7 @@ class RecordingCueService : Service() {
 
         fun start(context: Context) {
             val intent = Intent(context, RecordingCueService::class.java)
-            ContextCompat.startForegroundService(context, intent)
+            runCatching { ContextCompat.startForegroundService(context, intent) }
         }
 
         fun update(context: Context) {

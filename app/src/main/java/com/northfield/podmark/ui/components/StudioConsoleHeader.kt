@@ -122,10 +122,7 @@ fun StudioConsoleHeader(
                 Spacer(modifier = Modifier.width(8.dp))
 
                 Surface(
-                    modifier = Modifier
-                        .clip(RoundedCornerShape(999.dp))
-                        .clickable(onClick = onTierBadgeClick)
-                        .testTag("btn_header_tier_badge"),
+                    shape = RoundedCornerShape(999.dp),
                     color = badgeBg,
                 ) {
                     Text(
@@ -140,7 +137,11 @@ fun StudioConsoleHeader(
                         } else {
                             MaterialTheme.colorScheme.onSurfaceVariant
                         },
-                        modifier = Modifier.padding(horizontal = 12.dp, vertical = 6.dp),
+                        modifier = Modifier
+                            .clip(RoundedCornerShape(999.dp))
+                            .clickable(onClick = onTierBadgeClick)
+                            .padding(horizontal = 12.dp, vertical = 6.dp)
+                            .testTag("btn_header_tier_badge"),
                     )
                 }
             }
@@ -153,13 +154,18 @@ fun StudioConsoleHeader(
                 Text(
                     text = TimecodeEngine.formatStudioClock(elapsedMs),
                     style = TimecodeHeroStyle,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis,
                     color = if (isRecordingActive) {
                         MaterialTheme.colorScheme.primary
                     } else {
                         MaterialTheme.colorScheme.onSurface
                     },
-                    modifier = Modifier.testTag("studio_elapsed_clock"),
+                    modifier = Modifier
+                        .weight(1f)
+                        .testTag("studio_elapsed_clock"),
                 )
+                Spacer(modifier = Modifier.width(8.dp))
 
                 Surface(
                     shape = RoundedCornerShape(6.dp),

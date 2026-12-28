@@ -40,6 +40,7 @@ import androidx.compose.ui.geometry.CornerRadius
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.luminance
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
@@ -49,10 +50,8 @@ import com.northfield.podmark.domain.PaceStatus
 import com.northfield.podmark.domain.SponsorPaceMetrics
 import com.northfield.podmark.domain.SponsorScript
 import com.northfield.podmark.ui.PodMarkUiState
+import com.northfield.podmark.ui.theme.AmberCautionDark
 import com.northfield.podmark.ui.theme.AmberCautionLight
-import com.northfield.podmark.ui.theme.BroadcastEmeraldLight
-import com.northfield.podmark.ui.theme.CueIndigoBright
-import com.northfield.podmark.ui.theme.TallyRedBright
 import com.northfield.podmark.ui.theme.TimecodeHeroStyle
 import java.util.Locale
 
@@ -217,7 +216,7 @@ fun SponsorTeleprompterScreen(
                         Text(
                             text = "${script.actualSeconds}s",
                             style = MaterialTheme.typography.labelLarge,
-                            color = BroadcastEmeraldLight,
+                            color = MaterialTheme.colorScheme.tertiary,
                         )
                     }
                 }
@@ -226,11 +225,15 @@ fun SponsorTeleprompterScreen(
     }
 }
 
-private fun paceStatusColor(status: PaceStatus): Color = when (status) {
-    PaceStatus.ON_PACE, PaceStatus.READY -> BroadcastEmeraldLight
-    PaceStatus.RUSHING -> CueIndigoBright
-    PaceStatus.FALLING_BEHIND -> AmberCautionLight
-    PaceStatus.OVER_TIME -> TallyRedBright
+@Composable
+private fun paceStatusColor(status: PaceStatus): Color {
+    val isDark = MaterialTheme.colorScheme.surface.luminance() < 0.5f
+    return when (status) {
+        PaceStatus.ON_PACE, PaceStatus.READY -> MaterialTheme.colorScheme.tertiary
+        PaceStatus.RUSHING -> MaterialTheme.colorScheme.secondary
+        PaceStatus.FALLING_BEHIND -> if (isDark) AmberCautionDark else AmberCautionLight
+        PaceStatus.OVER_TIME -> MaterialTheme.colorScheme.primary
+    }
 }
 
 @Composable

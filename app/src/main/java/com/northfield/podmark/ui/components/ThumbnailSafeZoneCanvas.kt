@@ -125,10 +125,22 @@ fun ThumbnailSafeZoneCanvas(
             }
 
             // Bottom-right YouTube timestamp pill collision box
-            val badgeW = w * safeZone.badgeWidthFraction
-            val badgeH = 44f
-            val badgeX = w * safeZone.badgeStartX
-            val badgeY = h * safeZone.badgeStartY - 12f
+            val measured = textMeasurer.measure(
+                text = durationBadgeText,
+                style = TextStyle(
+                    fontFamily = JetBrainsMonoFamily,
+                    fontWeight = FontWeight.Bold,
+                    fontSize = 12.sp,
+                    color = Color.White,
+                ),
+            )
+            val badgeHPad = 10.dp.toPx()
+            val badgeVPad = 5.dp.toPx()
+            val badgeW = maxOf(w * safeZone.badgeWidthFraction, measured.size.width + badgeHPad * 2f)
+            val badgeH = measured.size.height + badgeVPad * 2f
+            val badgeX = (w * safeZone.badgeStartX).coerceIn(12f, (w - badgeW - 14f).coerceAtLeast(12f))
+            val badgeY = (h * safeZone.badgeStartY - badgeH * 0.3f)
+                .coerceIn(12f, (h - badgeH - 22f).coerceAtLeast(12f))
             drawRoundRect(
                 color = Color.Black.copy(alpha = 0.88f),
                 topLeft = Offset(badgeX, badgeY),
@@ -145,15 +157,6 @@ fun ThumbnailSafeZoneCanvas(
                 )
             }
 
-            val measured = textMeasurer.measure(
-                text = durationBadgeText,
-                style = TextStyle(
-                    fontFamily = JetBrainsMonoFamily,
-                    fontWeight = FontWeight.Bold,
-                    fontSize = 12.sp,
-                    color = Color.White,
-                ),
-            )
             drawText(
                 textLayoutResult = measured,
                 topLeft = Offset(

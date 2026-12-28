@@ -1,0 +1,37 @@
+appId: com.northfield.podmark
+---
+- launchApp
+- tapOn:
+    id: "nav_thumb_ab"
+- assertVisible:
+    id: "screen_thumb_ab"
+- assertVisible:
+    id: "canvas_thumbnail_safe_zone"
+- tapOn:
+    id: "nav_studio"
+- assertVisible:
+    id: "screen_studio"
+- scrollUntilVisible:
+    element:
+      id: "switch_pro_preview"
+    direction: DOWN
+    centerElement: true
+- tapOn:
+    id: "switch_pro_preview"
+- assertVisible:
+    id: "btn_header_tier_badge"
+    text: "PRO"
+- tapOn:
+    id: "nav_thumb_ab"
+- scrollUntilVisible:
+    element:
+      id: "btn_ai_thumb_critique"
+    direction: DOWN
+    centerElement: true
+- tapOn:
+    id: "btn_ai_thumb_critique"
+- extendedWaitUntil:
+    visible:
+      id: "card_ai_critique_result"
+    timeout: 15000
+- takeScreenshot: maestro-artifacts/03-thumbnail-ab-pro-critique
