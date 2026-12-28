@@ -219,6 +219,25 @@ fun ThumbnailWorkbenchScreen(
             )
         }
 
+        if (exp.aiCritiqueSummary.isNotBlank()) {
+            item {
+                Surface(
+                    shape = RoundedCornerShape(14.dp),
+                    color = MaterialTheme.colorScheme.secondaryContainer,
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .testTag("card_ai_critique_result"),
+                ) {
+                    Text(
+                        text = exp.aiCritiqueSummary,
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = MaterialTheme.colorScheme.onSecondaryContainer,
+                        modifier = Modifier.padding(14.dp),
+                    )
+                }
+            }
+        }
+
         item {
             Button(
                 onClick = onRunAiCritique,
@@ -240,25 +259,6 @@ fun ThumbnailWorkbenchScreen(
                     Icon(Icons.Rounded.AutoAwesome, contentDescription = null)
                     Spacer(modifier = Modifier.width(8.dp))
                     Text(stringResource(R.string.thumb_ai_critique_btn))
-                }
-            }
-        }
-
-        if (exp.aiCritiqueSummary.isNotBlank()) {
-            item {
-                Surface(
-                    shape = RoundedCornerShape(14.dp),
-                    color = MaterialTheme.colorScheme.secondaryContainer,
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .testTag("card_ai_critique_result"),
-                ) {
-                    Text(
-                        text = exp.aiCritiqueSummary,
-                        style = MaterialTheme.typography.bodyMedium,
-                        color = MaterialTheme.colorScheme.onSecondaryContainer,
-                        modifier = Modifier.padding(14.dp),
-                    )
                 }
             }
         }

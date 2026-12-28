@@ -12,6 +12,7 @@ import com.northfield.podmark.domain.CueMarker
 import com.northfield.podmark.domain.ThumbnailSafeZoneEngine
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
+import kotlinx.coroutines.withTimeoutOrNull
 
 data class AiCritiqueResult(
     val text: String,
@@ -45,14 +46,16 @@ class GeminiStudioAssistant(private val context: Context) {
                             "2) Timestamp badge & 50-char truncation safety, 3) Recommended winner + 1 hook edit.",
                     )
                 }
-                val response = model.generateContent(
-                    content {
-                        if (bmpA != null) image(bmpA)
-                        if (bmpB != null) image(bmpB)
-                        text(prompt)
-                    },
-                )
-                response.text?.trim().orEmpty()
+                val response = withTimeoutOrNull(8_000L) {
+                    model.generateContent(
+                        content {
+                            if (bmpA != null) image(bmpA)
+                            if (bmpB != null) image(bmpB)
+                            text(prompt)
+                        },
+                    )
+                }
+                response?.text?.trim().orEmpty()
             }.getOrNull()
 
             if (!liveResult.isNullOrBlank()) {

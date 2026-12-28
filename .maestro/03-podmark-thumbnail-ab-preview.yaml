@@ -30,6 +30,8 @@ appId: com.northfield.podmark
     centerElement: true
 - tapOn:
     id: "btn_ai_thumb_critique"
-- assertVisible:
-    id: "card_ai_critique_result"
+- extendedWaitUntil:
+    visible:
+      id: "card_ai_critique_result"
+    timeout: 15000
 - takeScreenshot: maestro-artifacts/03-thumbnail-ab-pro-critique
